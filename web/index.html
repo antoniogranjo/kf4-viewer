@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>King's Field IV — World Architecture Viewer</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="viewport"></canvas>
+  <div id="labels-layer"></div>
+
+  <!-- Top-left title & mode switcher -->
+  <header id="hud-top">
+    <div class="brand">
+      <button id="btn-sidebar" class="icon-btn" title="Toggle Map List (Tab)">☰</button>
+      <div>
+        <h1>KF4 World Viewer</h1>
+        <p id="status-line">Loading test room…</p>
+      </div>
+    </div>
+    <div class="mode-switch">
+      <button id="btn-mode-single" class="active" title="Load ./test_room.glb (099.map)">Test Room (099)</button>
+      <button id="btn-mode-world" title="Stream all interconnected maps in BFS extraction order">Full World (60+)</button>
+    </div>
+  </header>
+
+  <!-- Top-right compact controls -->
+  <aside id="hud-controls">
+    <div class="ctrl-row">
+      <label for="sel-shading">Shading</label>
+      <select id="sel-shading">
+        <option value="vertex">Vertex Color</option>
+        <option value="zone">Zone Color</option>
+        <option value="clay">Clay Maquette</option>
+        <option value="wire">Wireframe</option>
+      </select>
+    </div>
+
+    <div class="ctrl-row toggle-group">
+      <button id="btn-side" class="chip active" title="Toggle DoubleSide vs FrontSide cutaway">Double-Sided</button>
+      <button id="btn-grid" class="chip active" title="Toggle 10m grid &amp; axes">Grid</button>
+      <button id="btn-labels" class="chip active" title="Toggle floating landmark labels">Labels</button>
+      <button id="btn-links" class="chip" title="Toggle map connection graph (amber = seam)">Links</button>
+    </div>
+
+    <div id="world-extras" class="ctrl-row toggle-group hidden">
+      <button id="btn-dark" class="chip" title="Toggle Dark Reality finale (039, 040)">Dark Reality</button>
+      <button id="btn-variants" class="chip" title="Toggle Forge story variants (018, 019)">Forge Variants</button>
+    </div>
+
+    <div class="ctrl-block">
+      <div class="slider-head">
+        <span>Y-Slice</span>
+        <span id="slice-readout">ALL</span>
+      </div>
+      <div class="dual-slider">
+        <input id="slice-min" type="range" min="-210" max="230" step="1" value="-210" />
+        <input id="slice-max" type="range" min="-210" max="230" step="1" value="230" />
+      </div>
+    </div>
+
+    <div class="ctrl-row">
+      <button id="btn-reset" class="chip wide" title="Reset Camera (R)">Reset View (R)</button>
+    </div>
+
+    <div id="progress-wrap" class="hidden">
+      <div id="progress-bar"></div>
+    </div>
+  </aside>
+
+  <!-- Collapsible left sidebar -->
+  <nav id="sidebar" class="collapsed">
+    <div class="sidebar-head">
+      <input id="search-maps" type="search" placeholder="Filter maps or zones…" />
+      <div class="sidebar-actions">
+        <button id="btn-show-all" class="mini-btn">All</button>
+        <button id="btn-hide-all" class="mini-btn">None</button>
+      </div>
+    </div>
+    <div id="map-list"></div>
+  </nav>
+
+  <!-- Bottom readout -->
+  <footer id="hud-bottom">
+    <span id="stats-readout">Verts: — · Tris: — · Bounds: —</span>
+    <span class="hint">LMB orbit · RMB pan · Scroll zoom · WASD/QE fly · Shift fast · R reset</span>
+  </footer>
+
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>

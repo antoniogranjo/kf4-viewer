@@ -1,0 +1,4928 @@
+{
+  "title": "King's Field IV (SLUS-20318) World Map",
+  "coordScale": 0.01,
+  "components": [
+    {
+      "id": 0,
+      "name": "Main Seamless World",
+      "seed": 99,
+      "mapCount": 62,
+      "maps": [
+        99,
+        0,
+        4,
+        98,
+        8,
+        96,
+        29,
+        5,
+        9,
+        2,
+        95,
+        12,
+        97,
+        11,
+        15,
+        100,
+        101,
+        102,
+        7,
+        105,
+        107,
+        31,
+        103,
+        16,
+        104,
+        6,
+        41,
+        106,
+        108,
+        109,
+        111,
+        115,
+        26,
+        13,
+        20,
+        17,
+        18,
+        19,
+        30,
+        42,
+        110,
+        113,
+        112,
+        33,
+        116,
+        27,
+        28,
+        22,
+        14,
+        24,
+        32,
+        114,
+        35,
+        34,
+        21,
+        43,
+        23,
+        25,
+        44,
+        37,
+        36,
+        38
+      ]
+    },
+    {
+      "id": 1,
+      "name": "The Dark Reality (Disconnected Finale)",
+      "seed": 39,
+      "mapCount": 2,
+      "maps": [
+        39,
+        40
+      ]
+    }
+  ],
+  "seams": [
+    {
+      "a": 29,
+      "b": 96,
+      "deltaKF4": [
+        -15.0,
+        175.0,
+        1.0
+      ],
+      "deltaMeters": [
+        -0.15,
+        -1.75,
+        -0.01
+      ],
+      "maxErrorKF4": 175.0,
+      "maxErrorMeters": 1.75
+    },
+    {
+      "a": 5,
+      "b": 95,
+      "deltaKF4": [
+        10.0,
+        300.0,
+        0.0
+      ],
+      "deltaMeters": [
+        0.1,
+        -3.0,
+        -0.0
+      ],
+      "maxErrorKF4": 300.0,
+      "maxErrorMeters": 3.0
+    },
+    {
+      "a": 31,
+      "b": 111,
+      "deltaKF4": [
+        0.0,
+        150.0,
+        200.0
+      ],
+      "deltaMeters": [
+        0.0,
+        -1.5,
+        -2.0
+      ],
+      "maxErrorKF4": 200.0,
+      "maxErrorMeters": 2.0
+    },
+    {
+      "a": 16,
+      "b": 105,
+      "deltaKF4": [
+        0.0,
+        -175.0,
+        0.0
+      ],
+      "deltaMeters": [
+        0.0,
+        1.75,
+        -0.0
+      ],
+      "maxErrorKF4": 175.0,
+      "maxErrorMeters": 1.75
+    },
+    {
+      "a": 22,
+      "b": 32,
+      "deltaKF4": [
+        -50.0,
+        -650.0,
+        -750.0
+      ],
+      "deltaMeters": [
+        -0.5,
+        6.5,
+        7.5
+      ],
+      "maxErrorKF4": 750.0,
+      "maxErrorMeters": 7.5
+    },
+    {
+      "a": 23,
+      "b": 32,
+      "deltaKF4": [
+        -50.0,
+        -650.0,
+        -750.0
+      ],
+      "deltaMeters": [
+        -0.5,
+        6.5,
+        7.5
+      ],
+      "maxErrorKF4": 750.0,
+      "maxErrorMeters": 7.5
+    }
+  ],
+  "maps": [
+    {
+      "order": 1,
+      "id": 99,
+      "file": "099.glb",
+      "name": "Palace of Oath Exterior",
+      "primaNum": 1,
+      "zone": "Approach & Village",
+      "zoneColor": "#c7b28a",
+      "component": 0,
+      "depth": 0,
+      "parent": null,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldOffset": [
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "playerStartLocalKF4": [
+        -4390.0,
+        10.0,
+        -12733.0
+      ],
+      "playerStart": [
+        -43.9,
+        -0.1,
+        127.33
+      ],
+      "recordCount": 91,
+      "recordModelCount": 85,
+      "bbox": {
+        "min": [
+          -86.9,
+          -2.4,
+          -35.3
+        ],
+        "max": [
+          59.0,
+          25.25,
+          150.7
+        ]
+      },
+      "anchor": [
+        -43.9,
+        15.43,
+        127.33
+      ],
+      "stats": {
+        "bytes": 1125396,
+        "vertices": 35536,
+        "triangles": 27439,
+        "recordsUsed": 90,
+        "vifErrors": 0,
+        "windingFlipped": 12659
+      }
+    },
+    {
+      "order": 2,
+      "id": 0,
+      "file": "000.glb",
+      "name": "Village Ruins",
+      "primaNum": 2,
+      "zone": "Approach & Village",
+      "zoneColor": "#c7b28a",
+      "component": 0,
+      "depth": 1,
+      "parent": 99,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -14400.0,
+        400.0,
+        -4000.0
+      ],
+      "worldOffsetKF4": [
+        -14400.0,
+        400.0,
+        -4000.0
+      ],
+      "worldOffset": [
+        -144.0,
+        -4.0,
+        40.0
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        -4800.0
+      ],
+      "playerStart": [
+        -144.0,
+        -4.0,
+        88.0
+      ],
+      "recordCount": 70,
+      "recordModelCount": 70,
+      "bbox": {
+        "min": [
+          -327.86,
+          -55.25,
+          -106.0
+        ],
+        "max": [
+          -60.3,
+          27.67,
+          187.35
+        ]
+      },
+      "anchor": [
+        -144.0,
+        2.0,
+        88.0
+      ],
+      "stats": {
+        "bytes": 1481392,
+        "vertices": 46666,
+        "triangles": 36692,
+        "recordsUsed": 69,
+        "vifErrors": 0,
+        "windingFlipped": 17180
+      }
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "file": "004.glb",
+      "name": "East Valley",
+      "primaNum": 3,
+      "zone": "Approach & Village",
+      "zoneColor": "#c7b28a",
+      "component": 0,
+      "depth": 1,
+      "parent": 99,
+      "variantOf": null,
+      "localOffsetKF4": [
+        5345.0,
+        0.0,
+        -10900.0
+      ],
+      "worldOffsetKF4": [
+        5345.0,
+        0.0,
+        -10900.0
+      ],
+      "worldOffset": [
+        53.45,
+        -0.0,
+        109.0
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        -600.0,
+        0.0
+      ],
+      "playerStart": [
+        53.45,
+        6.0,
+        109.0
+      ],
+      "recordCount": 27,
+      "recordModelCount": 27,
+      "bbox": {
+        "min": [
+          33.45,
+          -5.18,
+          37.0
+        ],
+        "max": [
+          165.45,
+          45.19,
+          173.0
+        ]
+      },
+      "anchor": [
+        53.45,
+        24.0,
+        109.0
+      ],
+      "stats": {
+        "bytes": 882664,
+        "vertices": 27596,
+        "triangles": 22726,
+        "recordsUsed": 26,
+        "vifErrors": 0,
+        "windingFlipped": 10964
+      }
+    },
+    {
+      "order": 4,
+      "id": 98,
+      "file": "098.glb",
+      "name": "Palace of Oath Interior",
+      "primaNum": 4,
+      "zone": "Approach & Village",
+      "zoneColor": "#c7b28a",
+      "component": 0,
+      "depth": 1,
+      "parent": 99,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldOffset": [
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        -200.0,
+        600.0
+      ],
+      "playerStart": [
+        0.0,
+        2.0,
+        -6.0
+      ],
+      "recordCount": 71,
+      "recordModelCount": 69,
+      "bbox": {
+        "min": [
+          -66.58,
+          -6.0,
+          -51.5
+        ],
+        "max": [
+          42.07,
+          24.25,
+          90.28
+        ]
+      },
+      "anchor": [
+        0.0,
+        13.12,
+        -6.0
+      ],
+      "stats": {
+        "bytes": 839876,
+        "vertices": 26622,
+        "triangles": 19968,
+        "recordsUsed": 70,
+        "vifErrors": 0,
+        "windingFlipped": 9163
+      }
+    },
+    {
+      "order": 5,
+      "id": 8,
+      "file": "008.glb",
+      "name": "Upper Mines",
+      "primaNum": 7,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 1,
+      "parent": 99,
+      "variantOf": null,
+      "localOffsetKF4": [
+        11100.0,
+        2050.0,
+        1900.0
+      ],
+      "worldOffsetKF4": [
+        11100.0,
+        2050.0,
+        1900.0
+      ],
+      "worldOffset": [
+        111.0,
+        -20.5,
+        -19.0
+      ],
+      "playerStartLocalKF4": [
+        -4800.0,
+        -2100.0,
+        -4000.0
+      ],
+      "playerStart": [
+        63.0,
+        0.5,
+        21.0
+      ],
+      "recordCount": 139,
+      "recordModelCount": 115,
+      "bbox": {
+        "min": [
+          42.82,
+          -12.84,
+          -23.0
+        ],
+        "max": [
+          171.74,
+          3.97,
+          75.97
+        ]
+      },
+      "anchor": [
+        63.0,
+        6.5,
+        21.0
+      ],
+      "stats": {
+        "bytes": 1194852,
+        "vertices": 37356,
+        "triangles": 30831,
+        "recordsUsed": 139,
+        "vifErrors": 0,
+        "windingFlipped": 15042
+      }
+    },
+    {
+      "order": 6,
+      "id": 96,
+      "file": "096.glb",
+      "name": "The Shop",
+      "primaNum": 5,
+      "zone": "Approach & Village",
+      "zoneColor": "#c7b28a",
+      "component": 0,
+      "depth": 2,
+      "parent": 0,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffset": [
+        -105.35,
+        -16.0,
+        106.75
+      ],
+      "playerStartLocalKF4": [
+        -1200.0,
+        200.0,
+        -1200.0
+      ],
+      "playerStart": [
+        -117.35,
+        -18.0,
+        118.75
+      ],
+      "recordCount": 28,
+      "recordModelCount": 25,
+      "bbox": {
+        "min": [
+          -152.35,
+          -18.59,
+          62.75
+        ],
+        "max": [
+          -93.35,
+          -8.0,
+          166.75
+        ]
+      },
+      "anchor": [
+        -117.35,
+        -9.29,
+        118.75
+      ],
+      "stats": {
+        "bytes": 317468,
+        "vertices": 9963,
+        "triangles": 7880,
+        "recordsUsed": 28,
+        "vifErrors": 0,
+        "windingFlipped": 3745
+      }
+    },
+    {
+      "order": 7,
+      "id": 29,
+      "file": "029.glb",
+      "name": "The Underground Canal",
+      "primaNum": 26,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 2,
+      "parent": 0,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -12135.0,
+        550.0,
+        -7570.0
+      ],
+      "worldOffsetKF4": [
+        -12135.0,
+        550.0,
+        -7570.0
+      ],
+      "worldOffset": [
+        -121.35,
+        -5.5,
+        75.7
+      ],
+      "playerStartLocalKF4": [
+        -5200.0,
+        0.0,
+        800.0
+      ],
+      "playerStart": [
+        -173.35,
+        -5.5,
+        67.7
+      ],
+      "recordCount": 14,
+      "recordModelCount": 14,
+      "bbox": {
+        "min": [
+          -209.35,
+          -30.75,
+          21.32
+        ],
+        "max": [
+          -126.41,
+          -8.25,
+          115.2
+        ]
+      },
+      "anchor": [
+        -173.35,
+        0.5,
+        67.7
+      ],
+      "stats": {
+        "bytes": 416296,
+        "vertices": 12958,
+        "triangles": 10862,
+        "recordsUsed": 13,
+        "vifErrors": 0,
+        "windingFlipped": 5204
+      }
+    },
+    {
+      "order": 8,
+      "id": 5,
+      "file": "005.glb",
+      "name": "Catacombs (Giant Spider's Lair)",
+      "primaNum": 9,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 2,
+      "parent": 98,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        800.0,
+        -875.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        800.0,
+        -875.0
+      ],
+      "worldOffset": [
+        0.0,
+        -8.0,
+        8.75
+      ],
+      "playerStartLocalKF4": [
+        -1900.0,
+        0.0,
+        -1700.0
+      ],
+      "playerStart": [
+        -19.0,
+        -8.0,
+        25.75
+      ],
+      "recordCount": 41,
+      "recordModelCount": 30,
+      "bbox": {
+        "min": [
+          -24.0,
+          -8.49,
+          -47.25
+        ],
+        "max": [
+          24.0,
+          8.0,
+          113.35
+        ]
+      },
+      "anchor": [
+        -19.0,
+        3.75,
+        25.75
+      ],
+      "stats": {
+        "bytes": 908592,
+        "vertices": 28909,
+        "triangles": 21125,
+        "recordsUsed": 41,
+        "vifErrors": 0,
+        "windingFlipped": 9727
+      }
+    },
+    {
+      "order": 9,
+      "id": 9,
+      "file": "009.glb",
+      "name": "Lower Mines",
+      "primaNum": 8,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 2,
+      "parent": 8,
+      "variantOf": null,
+      "localOffsetKF4": [
+        11100.0,
+        2050.0,
+        1900.0
+      ],
+      "worldOffsetKF4": [
+        11100.0,
+        2050.0,
+        1900.0
+      ],
+      "worldOffset": [
+        111.0,
+        -20.5,
+        -19.0
+      ],
+      "playerStartLocalKF4": [
+        2200.0,
+        -2200.0,
+        2000.0
+      ],
+      "playerStart": [
+        133.0,
+        1.5,
+        -39.0
+      ],
+      "recordCount": 45,
+      "recordModelCount": 42,
+      "bbox": {
+        "min": [
+          90.51,
+          -12.63,
+          -69.39
+        ],
+        "max": [
+          171.51,
+          6.02,
+          65.37
+        ]
+      },
+      "anchor": [
+        133.0,
+        7.5,
+        -39.0
+      ],
+      "stats": {
+        "bytes": 645188,
+        "vertices": 20125,
+        "triangles": 16758,
+        "recordsUsed": 45,
+        "vifErrors": 0,
+        "windingFlipped": 8022
+      }
+    },
+    {
+      "order": 10,
+      "id": 2,
+      "file": "002.glb",
+      "name": "Miner's Cemetery",
+      "primaNum": 6,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 3,
+      "parent": 96,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -14800.0,
+        300.0,
+        -18800.0
+      ],
+      "worldOffsetKF4": [
+        -14800.0,
+        300.0,
+        -18800.0
+      ],
+      "worldOffset": [
+        -148.0,
+        -3.0,
+        188.0
+      ],
+      "playerStartLocalKF4": [
+        5800.0,
+        -400.0,
+        -2480.0
+      ],
+      "playerStart": [
+        -90.0,
+        1.0,
+        212.8
+      ],
+      "recordCount": 92,
+      "recordModelCount": 92,
+      "bbox": {
+        "min": [
+          -328.0,
+          -52.75,
+          96.0
+        ],
+        "max": [
+          -26.7,
+          37.45,
+          290.54
+        ]
+      },
+      "anchor": [
+        -90.0,
+        7.0,
+        212.8
+      ],
+      "stats": {
+        "bytes": 1232940,
+        "vertices": 38683,
+        "triangles": 31207,
+        "recordsUsed": 91,
+        "vifErrors": 0,
+        "windingFlipped": 14605
+      }
+    },
+    {
+      "order": 11,
+      "id": 95,
+      "file": "095.glb",
+      "name": "Underground Graveyard (Upper/Lower)",
+      "primaNum": 10,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 3,
+      "parent": 96,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffset": [
+        -105.35,
+        -16.0,
+        106.75
+      ],
+      "playerStartLocalKF4": [
+        1600.0,
+        -200.0,
+        2000.0
+      ],
+      "playerStart": [
+        -89.35,
+        -14.0,
+        86.75
+      ],
+      "recordCount": 49,
+      "recordModelCount": 42,
+      "bbox": {
+        "min": [
+          -125.25,
+          -22.0,
+          6.75
+        ],
+        "max": [
+          -3.25,
+          6.17,
+          100.76
+        ]
+      },
+      "anchor": [
+        -89.35,
+        -3.92,
+        86.75
+      ],
+      "stats": {
+        "bytes": 858696,
+        "vertices": 27206,
+        "triangles": 20466,
+        "recordsUsed": 49,
+        "vifErrors": 0,
+        "windingFlipped": 9519
+      }
+    },
+    {
+      "order": 12,
+      "id": 12,
+      "file": "012.glb",
+      "name": "The Ancient City Exterior",
+      "primaNum": 13,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 3,
+      "parent": 5,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffset": [
+        0.0,
+        -8.0,
+        125.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        0.0,
+        -8.0,
+        125.85
+      ],
+      "recordCount": 51,
+      "recordModelCount": 51,
+      "bbox": {
+        "min": [
+          -97.0,
+          -12.04,
+          97.85
+        ],
+        "max": [
+          92.0,
+          12.0,
+          191.35
+        ]
+      },
+      "anchor": [
+        0.0,
+        3.98,
+        125.85
+      ],
+      "stats": {
+        "bytes": 862176,
+        "vertices": 27169,
+        "triangles": 21226,
+        "recordsUsed": 51,
+        "vifErrors": 0,
+        "windingFlipped": 9988
+      }
+    },
+    {
+      "order": 13,
+      "id": 97,
+      "file": "097.glb",
+      "name": "Icon of Healing",
+      "primaNum": 12,
+      "zone": "Mines & Graveyard",
+      "zoneColor": "#8e8279",
+      "component": 0,
+      "depth": 4,
+      "parent": 95,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffsetKF4": [
+        -10535.0,
+        1600.0,
+        -10675.0
+      ],
+      "worldOffset": [
+        -105.35,
+        -16.0,
+        106.75
+      ],
+      "playerStartLocalKF4": [
+        7000.0,
+        -900.0,
+        9700.0
+      ],
+      "playerStart": [
+        -35.35,
+        -7.0,
+        9.75
+      ],
+      "recordCount": 16,
+      "recordModelCount": 15,
+      "bbox": {
+        "min": [
+          -89.35,
+          -17.0,
+          -33.25
+        ],
+        "max": [
+          -12.15,
+          -2.5,
+          32.75
+        ]
+      },
+      "anchor": [
+        -35.35,
+        -1.0,
+        9.75
+      ],
+      "stats": {
+        "bytes": 125336,
+        "vertices": 3884,
+        "triangles": 3210,
+        "recordsUsed": 16,
+        "vifErrors": 0,
+        "windingFlipped": 1549
+      }
+    },
+    {
+      "order": 14,
+      "id": 11,
+      "file": "011.glb",
+      "name": "The Armory",
+      "primaNum": 14,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 4,
+      "parent": 12,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffset": [
+        0.0,
+        -8.0,
+        125.85
+      ],
+      "playerStartLocalKF4": [
+        6000.0,
+        200.0,
+        4400.0
+      ],
+      "playerStart": [
+        60.0,
+        -10.0,
+        81.85
+      ],
+      "recordCount": 6,
+      "recordModelCount": 4,
+      "bbox": {
+        "min": [
+          38.0,
+          -10.25,
+          69.85
+        ],
+        "max": [
+          82.0,
+          2.0,
+          105.85
+        ]
+      },
+      "anchor": [
+        60.0,
+        -0.12,
+        81.85
+      ],
+      "stats": {
+        "bytes": 84472,
+        "vertices": 2630,
+        "triangles": 2048,
+        "recordsUsed": 6,
+        "vifErrors": 0,
+        "windingFlipped": 980
+      }
+    },
+    {
+      "order": 15,
+      "id": 15,
+      "file": "015.glb",
+      "name": "The Ancient City, Level 3, West",
+      "primaNum": 15,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 4,
+      "parent": 12,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffsetKF4": [
+        0.0,
+        800.0,
+        -12585.0
+      ],
+      "worldOffset": [
+        0.0,
+        -8.0,
+        125.85
+      ],
+      "playerStartLocalKF4": [
+        2000.0,
+        0.0,
+        -4500.0
+      ],
+      "playerStart": [
+        20.0,
+        -8.0,
+        170.85
+      ],
+      "recordCount": 43,
+      "recordModelCount": 42,
+      "bbox": {
+        "min": [
+          -21.5,
+          -35.7,
+          117.85
+        ],
+        "max": [
+          162.1,
+          5.9,
+          245.77
+        ]
+      },
+      "anchor": [
+        20.0,
+        -2.0,
+        170.85
+      ],
+      "stats": {
+        "bytes": 824516,
+        "vertices": 26086,
+        "triangles": 19812,
+        "recordsUsed": 43,
+        "vifErrors": 0,
+        "windingFlipped": 9185
+      }
+    },
+    {
+      "order": 16,
+      "id": 100,
+      "file": "100.glb",
+      "name": "The Ancient City, Level 3, Central Tower",
+      "primaNum": 16,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 5,
+      "parent": 15,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        200.0,
+        -1900.0,
+        0.0
+      ],
+      "playerStart": [
+        214.0,
+        -2.25,
+        169.85
+      ],
+      "recordCount": 72,
+      "recordModelCount": 58,
+      "bbox": {
+        "min": [
+          141.5,
+          -80.5,
+          103.85
+        ],
+        "max": [
+          282.5,
+          15.75,
+          231.85
+        ]
+      },
+      "anchor": [
+        214.0,
+        3.75,
+        169.85
+      ],
+      "stats": {
+        "bytes": 1234496,
+        "vertices": 39050,
+        "triangles": 29806,
+        "recordsUsed": 72,
+        "vifErrors": 0,
+        "windingFlipped": 13937
+      }
+    },
+    {
+      "order": 17,
+      "id": 101,
+      "file": "101.glb",
+      "name": "The Ancient City, Level 3, North",
+      "primaNum": 17,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 6,
+      "parent": 100,
+      "variantOf": null,
+      "localOffsetKF4": [
+        17400.0,
+        1925.0,
+        -9085.0
+      ],
+      "worldOffsetKF4": [
+        17400.0,
+        1925.0,
+        -9085.0
+      ],
+      "worldOffset": [
+        174.0,
+        -19.25,
+        90.85
+      ],
+      "playerStartLocalKF4": [
+        -800.0,
+        0.0,
+        -1200.0
+      ],
+      "playerStart": [
+        166.0,
+        -19.25,
+        102.85
+      ],
+      "recordCount": 27,
+      "recordModelCount": 24,
+      "bbox": {
+        "min": [
+          151.0,
+          -19.25,
+          30.35
+        ],
+        "max": [
+          264.0,
+          -3.75,
+          109.35
+        ]
+      },
+      "anchor": [
+        166.0,
+        -7.5,
+        102.85
+      ],
+      "stats": {
+        "bytes": 484412,
+        "vertices": 15297,
+        "triangles": 11687,
+        "recordsUsed": 27,
+        "vifErrors": 0,
+        "windingFlipped": 5401
+      }
+    },
+    {
+      "order": 18,
+      "id": 102,
+      "file": "102.glb",
+      "name": "The Ancient City, Level 3, East",
+      "primaNum": 19,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 6,
+      "parent": 100,
+      "variantOf": null,
+      "localOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        282.5,
+        -17.0,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        800.0,
+        0.0,
+        -11400.0
+      ],
+      "playerStart": [
+        290.5,
+        -17.0,
+        283.85
+      ],
+      "recordCount": 61,
+      "recordModelCount": 55,
+      "bbox": {
+        "min": [
+          251.5,
+          -24.1,
+          71.35
+        ],
+        "max": [
+          364.75,
+          1.605,
+          309.85
+        ]
+      },
+      "anchor": [
+        290.5,
+        -7.25,
+        283.85
+      ],
+      "stats": {
+        "bytes": 935524,
+        "vertices": 29549,
+        "triangles": 22734,
+        "recordsUsed": 61,
+        "vifErrors": 0,
+        "windingFlipped": 10642
+      }
+    },
+    {
+      "order": 19,
+      "id": 7,
+      "file": "007.glb",
+      "name": "The King's Throne, Lower",
+      "primaNum": 24,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 6,
+      "parent": 100,
+      "variantOf": null,
+      "localOffsetKF4": [
+        29700.0,
+        -1375.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        29700.0,
+        -1375.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        297.0,
+        13.75,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        2600.0,
+        0.0,
+        300.0
+      ],
+      "playerStart": [
+        323.0,
+        13.75,
+        166.85
+      ],
+      "recordCount": 120,
+      "recordModelCount": 97,
+      "bbox": {
+        "min": [
+          221.0,
+          7.75,
+          99.85
+        ],
+        "max": [
+          341.0,
+          31.75,
+          253.85
+        ]
+      },
+      "anchor": [
+        323.0,
+        23.75,
+        166.85
+      ],
+      "stats": {
+        "bytes": 656252,
+        "vertices": 20579,
+        "triangles": 16563,
+        "recordsUsed": 120,
+        "vifErrors": 0,
+        "windingFlipped": 7944
+      }
+    },
+    {
+      "order": 20,
+      "id": 105,
+      "file": "105.glb",
+      "name": "The Ancient City, Level 3, South",
+      "primaNum": 32,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 6,
+      "parent": 100,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        -200.0,
+        -8000.0
+      ],
+      "playerStart": [
+        212.0,
+        -19.25,
+        249.85
+      ],
+      "recordCount": 52,
+      "recordModelCount": 48,
+      "bbox": {
+        "min": [
+          136.5,
+          -45.75,
+          218.85
+        ],
+        "max": [
+          298.5,
+          -8.25,
+          307.85
+        ]
+      },
+      "anchor": [
+        212.0,
+        -13.25,
+        249.85
+      ],
+      "stats": {
+        "bytes": 690088,
+        "vertices": 21781,
+        "triangles": 16788,
+        "recordsUsed": 52,
+        "vifErrors": 0,
+        "windingFlipped": 7693
+      }
+    },
+    {
+      "order": 21,
+      "id": 107,
+      "file": "107.glb",
+      "name": "The Ancient City, Level 2, Central Tower",
+      "primaNum": 37,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 6,
+      "parent": 100,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        2600.0,
+        0.0
+      ],
+      "playerStart": [
+        212.0,
+        -47.25,
+        169.85
+      ],
+      "recordCount": 51,
+      "recordModelCount": 39,
+      "bbox": {
+        "min": [
+          151.0,
+          -95.25,
+          87.85
+        ],
+        "max": [
+          273.0,
+          8.75,
+          230.85
+        ]
+      },
+      "anchor": [
+        212.0,
+        -39.25,
+        169.85
+      ],
+      "stats": {
+        "bytes": 1102796,
+        "vertices": 34972,
+        "triangles": 26208,
+        "recordsUsed": 51,
+        "vifErrors": 0,
+        "windingFlipped": 12122
+      }
+    },
+    {
+      "order": 22,
+      "id": 31,
+      "file": "031.glb",
+      "name": "North Cliffs",
+      "primaNum": 18,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 7,
+      "parent": 101,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        4725.0,
+        -4685.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        4725.0,
+        -4685.0
+      ],
+      "worldOffset": [
+        212.0,
+        -47.25,
+        46.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        2400.0
+      ],
+      "playerStart": [
+        212.0,
+        -47.25,
+        22.85
+      ],
+      "recordCount": 44,
+      "recordModelCount": 29,
+      "bbox": {
+        "min": [
+          122.9,
+          -88.54,
+          -51.07
+        ],
+        "max": [
+          299.56,
+          75.89,
+          51.39
+        ]
+      },
+      "anchor": [
+        212.0,
+        -2.33,
+        22.85
+      ],
+      "stats": {
+        "bytes": 591328,
+        "vertices": 18459,
+        "triangles": 15277,
+        "recordsUsed": 44,
+        "vifErrors": 0,
+        "windingFlipped": 7255
+      }
+    },
+    {
+      "order": 23,
+      "id": 103,
+      "file": "103.glb",
+      "name": "The Ancient City, Level 3, East Catacombs",
+      "primaNum": 20,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 7,
+      "parent": 102,
+      "variantOf": null,
+      "localOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        282.5,
+        -17.0,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        2200.0,
+        -1260.0,
+        9200.0
+      ],
+      "playerStart": [
+        304.5,
+        -4.4,
+        77.85
+      ],
+      "recordCount": 16,
+      "recordModelCount": 14,
+      "bbox": {
+        "min": [
+          262.7,
+          -16.2,
+          20.75
+        ],
+        "max": [
+          359.0,
+          36.75,
+          121.85
+        ]
+      },
+      "anchor": [
+        304.5,
+        14.28,
+        77.85
+      ],
+      "stats": {
+        "bytes": 403660,
+        "vertices": 12692,
+        "triangles": 9938,
+        "recordsUsed": 16,
+        "vifErrors": 0,
+        "windingFlipped": 4665
+      }
+    },
+    {
+      "order": 24,
+      "id": 16,
+      "file": "016.glb",
+      "name": "South Cliffs",
+      "primaNum": 27,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 7,
+      "parent": 102,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -32985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -32985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        329.85
+      ],
+      "playerStartLocalKF4": [
+        5700.0,
+        -1225.0,
+        -850.0
+      ],
+      "playerStart": [
+        269.0,
+        -9.0,
+        338.35
+      ],
+      "recordCount": 48,
+      "recordModelCount": 47,
+      "bbox": {
+        "min": [
+          109.0,
+          -103.0,
+          290.35
+        ],
+        "max": [
+          397.5,
+          11.43,
+          411.35
+        ]
+      },
+      "anchor": [
+        269.0,
+        -3.0,
+        338.35
+      ],
+      "stats": {
+        "bytes": 734896,
+        "vertices": 23084,
+        "triangles": 18403,
+        "recordsUsed": 48,
+        "vifErrors": 0,
+        "windingFlipped": 8614
+      }
+    },
+    {
+      "order": 25,
+      "id": 104,
+      "file": "104.glb",
+      "name": "The Ancient City, Level 3, Craftsman's Room",
+      "primaNum": 35,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 7,
+      "parent": 102,
+      "variantOf": null,
+      "localOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        28250.0,
+        1700.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        282.5,
+        -17.0,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        7000.0,
+        700.0,
+        -3100.0
+      ],
+      "playerStart": [
+        352.5,
+        -24.0,
+        200.85
+      ],
+      "recordCount": 18,
+      "recordModelCount": 17,
+      "bbox": {
+        "min": [
+          286.0,
+          -25.75,
+          179.85
+        ],
+        "max": [
+          370.5,
+          -6.95,
+          263.85
+        ]
+      },
+      "anchor": [
+        352.5,
+        -12.35,
+        200.85
+      ],
+      "stats": {
+        "bytes": 273168,
+        "vertices": 8667,
+        "triangles": 6306,
+        "recordsUsed": 18,
+        "vifErrors": 0,
+        "windingFlipped": 2844
+      }
+    },
+    {
+      "order": 26,
+      "id": 6,
+      "file": "006.glb",
+      "name": "The King's Throne, Upper",
+      "primaNum": 23,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 7,
+      "parent": 7,
+      "variantOf": null,
+      "localOffsetKF4": [
+        32300.0,
+        -2895.0,
+        -19815.0
+      ],
+      "worldOffsetKF4": [
+        32300.0,
+        -2895.0,
+        -19815.0
+      ],
+      "worldOffset": [
+        323.0,
+        28.95,
+        198.15
+      ],
+      "playerStartLocalKF4": [
+        600.0,
+        200.0,
+        -1800.0
+      ],
+      "playerStart": [
+        329.0,
+        26.95,
+        216.15
+      ],
+      "recordCount": 152,
+      "recordModelCount": 113,
+      "bbox": {
+        "min": [
+          157.0,
+          20.15,
+          89.85
+        ],
+        "max": [
+          424.0,
+          55.25,
+          250.15
+        ]
+      },
+      "anchor": [
+        329.0,
+        41.7,
+        216.15
+      ],
+      "stats": {
+        "bytes": 946604,
+        "vertices": 29753,
+        "triangles": 23665,
+        "recordsUsed": 152,
+        "vifErrors": 0,
+        "windingFlipped": 11232
+      }
+    },
+    {
+      "order": 27,
+      "id": 41,
+      "file": "041.glb",
+      "name": "The King's Throne, Alcoves",
+      "primaNum": 25,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 7,
+      "parent": 7,
+      "variantOf": null,
+      "localOffsetKF4": [
+        29700.0,
+        -1375.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        29700.0,
+        -1375.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        297.0,
+        13.75,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -6000.0,
+        -200.0,
+        4600.0
+      ],
+      "playerStart": [
+        237.0,
+        15.75,
+        123.85
+      ],
+      "recordCount": 15,
+      "recordModelCount": 14,
+      "bbox": {
+        "min": [
+          223.7,
+          9.25,
+          111.85
+        ],
+        "max": [
+          358.38,
+          23.89,
+          263.15
+        ]
+      },
+      "anchor": [
+        237.0,
+        21.75,
+        123.85
+      ],
+      "stats": {
+        "bytes": 393976,
+        "vertices": 12389,
+        "triangles": 9695,
+        "recordsUsed": 15,
+        "vifErrors": 0,
+        "windingFlipped": 4543
+      }
+    },
+    {
+      "order": 28,
+      "id": 106,
+      "file": "106.glb",
+      "name": "The Ancient City, Level 3, South (Widda Areas)",
+      "primaNum": 33,
+      "zone": "Ancient City L3",
+      "zoneColor": "#7fa0c4",
+      "component": 0,
+      "depth": 7,
+      "parent": 105,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -4800.0,
+        0.0,
+        -9200.0
+      ],
+      "playerStart": [
+        164.0,
+        -21.25,
+        261.85
+      ],
+      "recordCount": 13,
+      "recordModelCount": 13,
+      "bbox": {
+        "min": [
+          120.5,
+          -28.0,
+          240.85
+        ],
+        "max": [
+          281.0,
+          -13.45,
+          327.25
+        ]
+      },
+      "anchor": [
+        164.0,
+        -15.25,
+        261.85
+      ],
+      "stats": {
+        "bytes": 174740,
+        "vertices": 5470,
+        "triangles": 4284,
+        "recordsUsed": 13,
+        "vifErrors": 0,
+        "windingFlipped": 2007
+      }
+    },
+    {
+      "order": 29,
+      "id": 108,
+      "file": "108.glb",
+      "name": "The Ancient City, Level 2, South",
+      "primaNum": 36,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 7,
+      "parent": 105,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        2450.0,
+        -6300.0
+      ],
+      "playerStart": [
+        212.0,
+        -45.75,
+        232.85
+      ],
+      "recordCount": 49,
+      "recordModelCount": 48,
+      "bbox": {
+        "min": [
+          154.21,
+          -51.75,
+          226.85
+        ],
+        "max": [
+          305.25,
+          -29.63,
+          318.85
+        ]
+      },
+      "anchor": [
+        212.0,
+        -36.69,
+        232.85
+      ],
+      "stats": {
+        "bytes": 683020,
+        "vertices": 21512,
+        "triangles": 16816,
+        "recordsUsed": 49,
+        "vifErrors": 0,
+        "windingFlipped": 7847
+      }
+    },
+    {
+      "order": 30,
+      "id": 109,
+      "file": "109.glb",
+      "name": "The Ancient City, Level 2, West",
+      "primaNum": 38,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 7,
+      "parent": 107,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -6300.0,
+        2450.0,
+        0.0
+      ],
+      "playerStart": [
+        149.0,
+        -45.75,
+        169.85
+      ],
+      "recordCount": 50,
+      "recordModelCount": 44,
+      "bbox": {
+        "min": [
+          38.56,
+          -53.75,
+          73.85
+        ],
+        "max": [
+          151.0,
+          -31.75,
+          245.96
+        ]
+      },
+      "anchor": [
+        149.0,
+        -38.75,
+        169.85
+      ],
+      "stats": {
+        "bytes": 620316,
+        "vertices": 19484,
+        "triangles": 15492,
+        "recordsUsed": 50,
+        "vifErrors": 0,
+        "windingFlipped": 7311
+      }
+    },
+    {
+      "order": 31,
+      "id": 111,
+      "file": "111.glb",
+      "name": "The Ancient City, Level 2, North",
+      "primaNum": 40,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 7,
+      "parent": 107,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        2450.0,
+        6300.0
+      ],
+      "playerStart": [
+        212.0,
+        -45.75,
+        106.85
+      ],
+      "recordCount": 48,
+      "recordModelCount": 42,
+      "bbox": {
+        "min": [
+          139.0,
+          -61.75,
+          45.85
+        ],
+        "max": [
+          259.5,
+          -34.95,
+          108.85
+        ]
+      },
+      "anchor": [
+        212.0,
+        -39.75,
+        106.85
+      ],
+      "stats": {
+        "bytes": 465920,
+        "vertices": 14646,
+        "triangles": 11531,
+        "recordsUsed": 48,
+        "vifErrors": 0,
+        "windingFlipped": 5407
+      }
+    },
+    {
+      "order": 32,
+      "id": 115,
+      "file": "115.glb",
+      "name": "The Ancient City, Level 1 & 2, East",
+      "primaNum": 53,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 7,
+      "parent": 107,
+      "variantOf": null,
+      "localOffsetKF4": [
+        31700.0,
+        6815.0,
+        -17485.0
+      ],
+      "worldOffsetKF4": [
+        31700.0,
+        6815.0,
+        -17485.0
+      ],
+      "worldOffset": [
+        317.0,
+        -68.15,
+        174.85
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        317.0,
+        -68.15,
+        174.85
+      ],
+      "recordCount": 47,
+      "recordModelCount": 44,
+      "bbox": {
+        "min": [
+          273.0,
+          -73.75,
+          110.85
+        ],
+        "max": [
+          365.5,
+          -34.15,
+          255.15
+        ]
+      },
+      "anchor": [
+        317.0,
+        -49.95,
+        174.85
+      ],
+      "stats": {
+        "bytes": 603152,
+        "vertices": 18935,
+        "triangles": 15099,
+        "recordsUsed": 47,
+        "vifErrors": 0,
+        "windingFlipped": 7158
+      }
+    },
+    {
+      "order": 33,
+      "id": 26,
+      "file": "026.glb",
+      "name": "Cliff Passage",
+      "primaNum": 41,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 8,
+      "parent": 31,
+      "variantOf": null,
+      "localOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffset": [
+        390.0,
+        -47.25,
+        -193.15
+      ],
+      "playerStartLocalKF4": [
+        -17000.0,
+        60.0,
+        -11265.0
+      ],
+      "playerStart": [
+        220.0,
+        -47.85,
+        -80.5
+      ],
+      "recordCount": 129,
+      "recordModelCount": 114,
+      "bbox": {
+        "min": [
+          175.9,
+          -59.3,
+          -186.89
+        ],
+        "max": [
+          358.48,
+          -27.25,
+          -34.94
+        ]
+      },
+      "anchor": [
+        220.0,
+        -39.27,
+        -80.5
+      ],
+      "stats": {
+        "bytes": 1644852,
+        "vertices": 51469,
+        "triangles": 42320,
+        "recordsUsed": 129,
+        "vifErrors": 0,
+        "windingFlipped": 20115
+      }
+    },
+    {
+      "order": 34,
+      "id": 13,
+      "file": "013.glb",
+      "name": "The Holy Forest",
+      "primaNum": 21,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 8,
+      "parent": 103,
+      "variantOf": null,
+      "localOffsetKF4": [
+        25270.0,
+        -3375.0,
+        -5875.0
+      ],
+      "worldOffsetKF4": [
+        25270.0,
+        -3375.0,
+        -5875.0
+      ],
+      "worldOffset": [
+        252.7,
+        33.75,
+        58.75
+      ],
+      "playerStartLocalKF4": [
+        5300.0,
+        -70.0,
+        -400.0
+      ],
+      "playerStart": [
+        305.7,
+        34.45,
+        62.75
+      ],
+      "recordCount": 64,
+      "recordModelCount": 62,
+      "bbox": {
+        "min": [
+          112.7,
+          23.75,
+          -81.25
+        ],
+        "max": [
+          392.7,
+          80.0,
+          198.75
+        ]
+      },
+      "anchor": [
+        305.7,
+        55.88,
+        62.75
+      ],
+      "stats": {
+        "bytes": 654340,
+        "vertices": 20535,
+        "triangles": 16447,
+        "recordsUsed": 63,
+        "vifErrors": 0,
+        "windingFlipped": 7766
+      }
+    },
+    {
+      "order": 35,
+      "id": 20,
+      "file": "020.glb",
+      "name": "The Earth Folks' Village",
+      "primaNum": 28,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 8,
+      "parent": 16,
+      "variantOf": null,
+      "localOffsetKF4": [
+        32900.0,
+        950.0,
+        -47435.0
+      ],
+      "worldOffsetKF4": [
+        32900.0,
+        950.0,
+        -47435.0
+      ],
+      "worldOffset": [
+        329.0,
+        -9.5,
+        474.35
+      ],
+      "playerStartLocalKF4": [
+        1750.0,
+        -310.0,
+        -4625.0
+      ],
+      "playerStart": [
+        346.5,
+        -6.4,
+        520.6
+      ],
+      "recordCount": 128,
+      "recordModelCount": 95,
+      "bbox": {
+        "min": [
+          249.0,
+          -15.83,
+          402.35
+        ],
+        "max": [
+          394.82,
+          5.7,
+          565.3
+        ]
+      },
+      "anchor": [
+        346.5,
+        -0.4,
+        520.6
+      ],
+      "stats": {
+        "bytes": 1132784,
+        "vertices": 35488,
+        "triangles": 28886,
+        "recordsUsed": 125,
+        "vifErrors": 0,
+        "windingFlipped": 13741
+      }
+    },
+    {
+      "order": 36,
+      "id": 17,
+      "file": "017.glb",
+      "name": "The Forge (Stage 1)",
+      "primaNum": 29,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 8,
+      "parent": 16,
+      "variantOf": null,
+      "localOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffset": [
+        163.0,
+        -9.5,
+        458.35
+      ],
+      "playerStartLocalKF4": [
+        -1200.0,
+        0.0,
+        5150.0
+      ],
+      "playerStart": [
+        151.0,
+        -9.5,
+        406.85
+      ],
+      "recordCount": 148,
+      "recordModelCount": 61,
+      "bbox": {
+        "min": [
+          131.0,
+          -25.75,
+          335.35
+        ],
+        "max": [
+          275.0,
+          8.5,
+          496.13
+        ]
+      },
+      "anchor": [
+        151.0,
+        -3.5,
+        406.85
+      ],
+      "stats": {
+        "bytes": 1659468,
+        "vertices": 52227,
+        "triangles": 41349,
+        "recordsUsed": 148,
+        "vifErrors": 0,
+        "windingFlipped": 19819
+      }
+    },
+    {
+      "order": 37,
+      "id": 18,
+      "file": "018.glb",
+      "name": "The Forge (Stage 2 - Earth King)",
+      "primaNum": 29,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 8,
+      "parent": 16,
+      "variantOf": 17,
+      "localOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffset": [
+        163.0,
+        -9.5,
+        458.35
+      ],
+      "playerStartLocalKF4": [
+        -1200.0,
+        0.0,
+        5180.0
+      ],
+      "playerStart": [
+        151.0,
+        -9.5,
+        406.55
+      ],
+      "recordCount": 91,
+      "recordModelCount": 65,
+      "bbox": {
+        "min": [
+          131.0,
+          -50.11,
+          382.35
+        ],
+        "max": [
+          275.0,
+          8.5,
+          494.35
+        ]
+      },
+      "anchor": [
+        151.0,
+        -3.5,
+        406.55
+      ],
+      "stats": {
+        "bytes": 1552120,
+        "vertices": 48819,
+        "triangles": 38783,
+        "recordsUsed": 91,
+        "vifErrors": 0,
+        "windingFlipped": 18486
+      }
+    },
+    {
+      "order": 38,
+      "id": 19,
+      "file": "019.glb",
+      "name": "The Forge (Stage 3)",
+      "primaNum": 29,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 8,
+      "parent": 16,
+      "variantOf": 17,
+      "localOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffsetKF4": [
+        16300.0,
+        950.0,
+        -45835.0
+      ],
+      "worldOffset": [
+        163.0,
+        -9.5,
+        458.35
+      ],
+      "playerStartLocalKF4": [
+        -1200.0,
+        0.0,
+        5180.0
+      ],
+      "playerStart": [
+        151.0,
+        -9.5,
+        406.55
+      ],
+      "recordCount": 92,
+      "recordModelCount": 65,
+      "bbox": {
+        "min": [
+          131.0,
+          -25.75,
+          382.35
+        ],
+        "max": [
+          275.0,
+          8.5,
+          496.13
+        ]
+      },
+      "anchor": [
+        151.0,
+        -3.5,
+        406.55
+      ],
+      "stats": {
+        "bytes": 1611504,
+        "vertices": 50707,
+        "triangles": 40195,
+        "recordsUsed": 92,
+        "vifErrors": 0,
+        "windingFlipped": 19101
+      }
+    },
+    {
+      "order": 39,
+      "id": 30,
+      "file": "030.glb",
+      "name": "The Passage of Light",
+      "primaNum": 57,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 8,
+      "parent": 6,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21090.0,
+        -4125.0,
+        -20585.0
+      ],
+      "worldOffsetKF4": [
+        21090.0,
+        -4125.0,
+        -20585.0
+      ],
+      "worldOffset": [
+        210.9,
+        41.25,
+        205.85
+      ],
+      "playerStartLocalKF4": [
+        6800.0,
+        -680.0,
+        -7800.0
+      ],
+      "playerStart": [
+        278.9,
+        48.05,
+        283.85
+      ],
+      "recordCount": 49,
+      "recordModelCount": 44,
+      "bbox": {
+        "min": [
+          -69.47,
+          23.25,
+          -34.52
+        ],
+        "max": [
+          491.27,
+          220.317,
+          526.22
+        ]
+      },
+      "anchor": [
+        278.9,
+        125.78,
+        283.85
+      ],
+      "stats": {
+        "bytes": 797100,
+        "vertices": 25040,
+        "triangles": 19955,
+        "recordsUsed": 49,
+        "vifErrors": 0,
+        "windingFlipped": 9330
+      }
+    },
+    {
+      "order": 40,
+      "id": 42,
+      "file": "042.glb",
+      "name": "The Sanctuary of Light",
+      "primaNum": 58,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 8,
+      "parent": 6,
+      "variantOf": null,
+      "localOffsetKF4": [
+        13750.0,
+        -4725.0,
+        -16385.0
+      ],
+      "worldOffsetKF4": [
+        13750.0,
+        -4725.0,
+        -16385.0
+      ],
+      "worldOffset": [
+        137.5,
+        47.25,
+        163.85
+      ],
+      "playerStartLocalKF4": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        147.5,
+        47.25,
+        163.85
+      ],
+      "recordCount": 28,
+      "recordModelCount": 24,
+      "bbox": {
+        "min": [
+          119.5,
+          17.01,
+          145.85
+        ],
+        "max": [
+          157.3,
+          87.67,
+          181.85
+        ]
+      },
+      "anchor": [
+        147.5,
+        56.34,
+        163.85
+      ],
+      "stats": {
+        "bytes": 726592,
+        "vertices": 22697,
+        "triangles": 18750,
+        "recordsUsed": 28,
+        "vifErrors": 0,
+        "windingFlipped": 8973
+      }
+    },
+    {
+      "order": 41,
+      "id": 110,
+      "file": "110.glb",
+      "name": "The Ancient City, Level 2, West (Sorcerer's Area)",
+      "primaNum": 39,
+      "zone": "Ancient City L2",
+      "zoneColor": "#5f85b0",
+      "component": 0,
+      "depth": 8,
+      "parent": 109,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -13700.0,
+        3090.0,
+        5500.0
+      ],
+      "playerStart": [
+        75.0,
+        -52.15,
+        114.85
+      ],
+      "recordCount": 64,
+      "recordModelCount": 35,
+      "bbox": {
+        "min": [
+          7.4,
+          -65.15,
+          79.35
+        ],
+        "max": [
+          87.0,
+          -36.15,
+          186.85
+        ]
+      },
+      "anchor": [
+        75.0,
+        -46.15,
+        114.85
+      ],
+      "stats": {
+        "bytes": 614392,
+        "vertices": 19341,
+        "triangles": 15133,
+        "recordsUsed": 64,
+        "vifErrors": 0,
+        "windingFlipped": 6979
+      }
+    },
+    {
+      "order": 42,
+      "id": 113,
+      "file": "113.glb",
+      "name": "The Ancient City, Level 1, West",
+      "primaNum": 50,
+      "zone": "Ancient City L1 & Treasury",
+      "zoneColor": "#4a6c94",
+      "component": 0,
+      "depth": 8,
+      "parent": 111,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -5650.0,
+        4050.0,
+        8800.0
+      ],
+      "playerStart": [
+        155.5,
+        -61.75,
+        81.85
+      ],
+      "recordCount": 47,
+      "recordModelCount": 47,
+      "bbox": {
+        "min": [
+          63.0,
+          -86.75,
+          71.35
+        ],
+        "max": [
+          221.0,
+          -56.75,
+          183.85
+        ]
+      },
+      "anchor": [
+        155.5,
+        -55.75,
+        81.85
+      ],
+      "stats": {
+        "bytes": 790036,
+        "vertices": 25003,
+        "triangles": 18947,
+        "recordsUsed": 47,
+        "vifErrors": 0,
+        "windingFlipped": 8641
+      }
+    },
+    {
+      "order": 43,
+      "id": 112,
+      "file": "112.glb",
+      "name": "The Ancient City, Level 1, Central Tower",
+      "primaNum": 52,
+      "zone": "Ancient City L1 & Treasury",
+      "zoneColor": "#4a6c94",
+      "component": 0,
+      "depth": 8,
+      "parent": 115,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        2125.0,
+        -16985.0
+      ],
+      "worldOffset": [
+        212.0,
+        -21.25,
+        169.85
+      ],
+      "playerStartLocalKF4": [
+        -400.0,
+        5600.0,
+        -800.0
+      ],
+      "playerStart": [
+        208.0,
+        -77.25,
+        177.85
+      ],
+      "recordCount": 56,
+      "recordModelCount": 49,
+      "bbox": {
+        "min": [
+          128.0,
+          -121.25,
+          69.3
+        ],
+        "max": [
+          275.0,
+          4.75,
+          280.45
+        ]
+      },
+      "anchor": [
+        208.0,
+        -54.25,
+        177.85
+      ],
+      "stats": {
+        "bytes": 1537804,
+        "vertices": 48280,
+        "triangles": 38818,
+        "recordsUsed": 56,
+        "vifErrors": 0,
+        "windingFlipped": 18283
+      }
+    },
+    {
+      "order": 44,
+      "id": 33,
+      "file": "033.glb",
+      "name": "Mansion of Howling Winds, Exterior",
+      "primaNum": 54,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 8,
+      "parent": 115,
+      "variantOf": null,
+      "localOffsetKF4": [
+        40300.0,
+        4615.0,
+        -26685.0
+      ],
+      "worldOffsetKF4": [
+        40300.0,
+        4615.0,
+        -26685.0
+      ],
+      "worldOffset": [
+        403.0,
+        -46.15,
+        266.85
+      ],
+      "playerStartLocalKF4": [
+        -4600.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        357.0,
+        -46.15,
+        266.85
+      ],
+      "recordCount": 47,
+      "recordModelCount": 46,
+      "bbox": {
+        "min": [
+          340.5,
+          -126.35,
+          151.48
+        ],
+        "max": [
+          484.98,
+          33.85,
+          350.85
+        ]
+      },
+      "anchor": [
+        357.0,
+        -40.15,
+        266.85
+      ],
+      "stats": {
+        "bytes": 557928,
+        "vertices": 17522,
+        "triangles": 13919,
+        "recordsUsed": 47,
+        "vifErrors": 0,
+        "windingFlipped": 6524
+      }
+    },
+    {
+      "order": 45,
+      "id": 116,
+      "file": "116.glb",
+      "name": "The Treasury",
+      "primaNum": 56,
+      "zone": "Ancient City L1 & Treasury",
+      "zoneColor": "#4a6c94",
+      "component": 0,
+      "depth": 8,
+      "parent": 115,
+      "variantOf": null,
+      "localOffsetKF4": [
+        30900.0,
+        7015.0,
+        -8115.0
+      ],
+      "worldOffsetKF4": [
+        30900.0,
+        7015.0,
+        -8115.0
+      ],
+      "worldOffset": [
+        309.0,
+        -70.15,
+        81.15
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        309.0,
+        -70.15,
+        81.15
+      ],
+      "recordCount": 62,
+      "recordModelCount": 49,
+      "bbox": {
+        "min": [
+          261.0,
+          -86.13,
+          25.95
+        ],
+        "max": [
+          369.0,
+          -56.15,
+          111.15
+        ]
+      },
+      "anchor": [
+        309.0,
+        -64.15,
+        81.15
+      ],
+      "stats": {
+        "bytes": 793960,
+        "vertices": 25131,
+        "triangles": 19034,
+        "recordsUsed": 62,
+        "vifErrors": 0,
+        "windingFlipped": 8861
+      }
+    },
+    {
+      "order": 46,
+      "id": 27,
+      "file": "027.glb",
+      "name": "Ocean Shore",
+      "primaNum": 42,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 9,
+      "parent": 26,
+      "variantOf": null,
+      "localOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffset": [
+        390.0,
+        -47.25,
+        -193.15
+      ],
+      "playerStartLocalKF4": [
+        -9100.0,
+        -20.0,
+        1000.0
+      ],
+      "playerStart": [
+        299.0,
+        -47.05,
+        -203.15
+      ],
+      "recordCount": 109,
+      "recordModelCount": 103,
+      "bbox": {
+        "min": [
+          218.0,
+          -71.58,
+          -300.88
+        ],
+        "max": [
+          510.0,
+          -20.69,
+          -81.61
+        ]
+      },
+      "anchor": [
+        299.0,
+        -41.05,
+        -203.15
+      ],
+      "stats": {
+        "bytes": 1236836,
+        "vertices": 38719,
+        "triangles": 31695,
+        "recordsUsed": 108,
+        "vifErrors": 0,
+        "windingFlipped": 14968
+      }
+    },
+    {
+      "order": 47,
+      "id": 28,
+      "file": "028.glb",
+      "name": "Seabed Cave",
+      "primaNum": 44,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 9,
+      "parent": 26,
+      "variantOf": null,
+      "localOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffsetKF4": [
+        39000.0,
+        4725.0,
+        19315.0
+      ],
+      "worldOffset": [
+        390.0,
+        -47.25,
+        -193.15
+      ],
+      "playerStartLocalKF4": [
+        -20000.0,
+        400.0,
+        5000.0
+      ],
+      "playerStart": [
+        190.0,
+        -51.25,
+        -243.15
+      ],
+      "recordCount": 84,
+      "recordModelCount": 78,
+      "bbox": {
+        "min": [
+          91.52,
+          -63.17,
+          -277.4
+        ],
+        "max": [
+          226.41,
+          -23.75,
+          -145.68
+        ]
+      },
+      "anchor": [
+        190.0,
+        -39.46,
+        -243.15
+      ],
+      "stats": {
+        "bytes": 978068,
+        "vertices": 30629,
+        "triangles": 24973,
+        "recordsUsed": 84,
+        "vifErrors": 0,
+        "windingFlipped": 11791
+      }
+    },
+    {
+      "order": 48,
+      "id": 22,
+      "file": "022.glb",
+      "name": "The Queen's Palace",
+      "primaNum": 45,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 9,
+      "parent": 26,
+      "variantOf": null,
+      "localOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffset": [
+        98.0,
+        -41.25,
+        -83.15
+      ],
+      "playerStartLocalKF4": [
+        6400.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        162.0,
+        -41.25,
+        -83.15
+      ],
+      "recordCount": 97,
+      "recordModelCount": 68,
+      "bbox": {
+        "min": [
+          9.0,
+          -49.25,
+          -137.15
+        ],
+        "max": [
+          175.9,
+          -23.25,
+          -14.2
+        ]
+      },
+      "anchor": [
+        162.0,
+        -32.25,
+        -83.15
+      ],
+      "stats": {
+        "bytes": 1471844,
+        "vertices": 46345,
+        "triangles": 36547,
+        "recordsUsed": 97,
+        "vifErrors": 0,
+        "windingFlipped": 17224
+      }
+    },
+    {
+      "order": 49,
+      "id": 14,
+      "file": "014.glb",
+      "name": "The Heart of the Forest",
+      "primaNum": 22,
+      "zone": "Holy Forest & King's Throne",
+      "zoneColor": "#6fa373",
+      "component": 0,
+      "depth": 9,
+      "parent": 13,
+      "variantOf": null,
+      "localOffsetKF4": [
+        18270.0,
+        -2675.0,
+        -11015.0
+      ],
+      "worldOffsetKF4": [
+        18270.0,
+        -2675.0,
+        -11015.0
+      ],
+      "worldOffset": [
+        182.7,
+        26.75,
+        110.15
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        182.7,
+        26.75,
+        110.15
+      ],
+      "recordCount": 243,
+      "recordModelCount": 91,
+      "bbox": {
+        "min": [
+          109.48,
+          21.75,
+          50.81
+        ],
+        "max": [
+          215.15,
+          37.65,
+          222.38
+        ]
+      },
+      "anchor": [
+        182.7,
+        33.7,
+        110.15
+      ],
+      "stats": {
+        "bytes": 1670032,
+        "vertices": 52659,
+        "triangles": 41155,
+        "recordsUsed": 243,
+        "vifErrors": 0,
+        "windingFlipped": 19302
+      }
+    },
+    {
+      "order": 50,
+      "id": 24,
+      "file": "024.glb",
+      "name": "The Cavern of Lava",
+      "primaNum": 30,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 9,
+      "parent": 17,
+      "variantOf": null,
+      "localOffsetKF4": [
+        9500.0,
+        -650.0,
+        -52635.0
+      ],
+      "worldOffsetKF4": [
+        9500.0,
+        -650.0,
+        -52635.0
+      ],
+      "worldOffset": [
+        95.0,
+        6.5,
+        526.35
+      ],
+      "playerStartLocalKF4": [
+        5800.0,
+        400.0,
+        4200.0
+      ],
+      "playerStart": [
+        153.0,
+        2.5,
+        484.35
+      ],
+      "recordCount": 42,
+      "recordModelCount": 40,
+      "bbox": {
+        "min": [
+          15.03,
+          -3.56,
+          442.26
+        ],
+        "max": [
+          166.73,
+          17.81,
+          546.96
+        ]
+      },
+      "anchor": [
+        153.0,
+        11.12,
+        484.35
+      ],
+      "stats": {
+        "bytes": 752724,
+        "vertices": 23445,
+        "triangles": 19736,
+        "recordsUsed": 42,
+        "vifErrors": 0,
+        "windingFlipped": 9399
+      }
+    },
+    {
+      "order": 51,
+      "id": 32,
+      "file": "032.glb",
+      "name": "The Egg Mines",
+      "primaNum": 48,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 9,
+      "parent": 113,
+      "variantOf": null,
+      "localOffsetKF4": [
+        3650.0,
+        4775.0,
+        3815.0
+      ],
+      "worldOffsetKF4": [
+        3650.0,
+        4775.0,
+        3815.0
+      ],
+      "worldOffset": [
+        36.5,
+        -47.75,
+        -38.15
+      ],
+      "playerStartLocalKF4": [
+        1050.0,
+        1800.0,
+        -3050.0
+      ],
+      "playerStart": [
+        47.0,
+        -65.75,
+        -7.65
+      ],
+      "recordCount": 75,
+      "recordModelCount": 61,
+      "bbox": {
+        "min": [
+          -158.46,
+          -134.23,
+          -88.32
+        ],
+        "max": [
+          125.99,
+          -17.03,
+          99.95
+        ]
+      },
+      "anchor": [
+        47.0,
+        -59.75,
+        -7.65
+      ],
+      "stats": {
+        "bytes": 1548176,
+        "vertices": 48487,
+        "triangles": 39624,
+        "recordsUsed": 75,
+        "vifErrors": 0,
+        "windingFlipped": 18749
+      }
+    },
+    {
+      "order": 52,
+      "id": 114,
+      "file": "114.glb",
+      "name": "The Ruins of the Dark Folk",
+      "primaNum": 51,
+      "zone": "Ancient City L1 & Treasury",
+      "zoneColor": "#4a6c94",
+      "component": 0,
+      "depth": 9,
+      "parent": 113,
+      "variantOf": null,
+      "localOffsetKF4": [
+        -400.0,
+        8585.0,
+        -21485.0
+      ],
+      "worldOffsetKF4": [
+        -400.0,
+        8585.0,
+        -21485.0
+      ],
+      "worldOffset": [
+        -4.0,
+        -85.85,
+        214.85
+      ],
+      "playerStartLocalKF4": [
+        6000.0,
+        -150.0,
+        3200.0
+      ],
+      "playerStart": [
+        56.0,
+        -84.35,
+        182.85
+      ],
+      "recordCount": 59,
+      "recordModelCount": 59,
+      "bbox": {
+        "min": [
+          -100.0,
+          -125.88,
+          154.69
+        ],
+        "max": [
+          72.49,
+          -39.4,
+          348.57
+        ]
+      },
+      "anchor": [
+        56.0,
+        -78.35,
+        182.85
+      ],
+      "stats": {
+        "bytes": 1096160,
+        "vertices": 34592,
+        "triangles": 26810,
+        "recordsUsed": 59,
+        "vifErrors": 0,
+        "windingFlipped": 12497
+      }
+    },
+    {
+      "order": 53,
+      "id": 35,
+      "file": "035.glb",
+      "name": "The Guardian's Room",
+      "primaNum": 59,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 9,
+      "parent": 112,
+      "variantOf": null,
+      "localOffsetKF4": [
+        21200.0,
+        11210.0,
+        -19425.0
+      ],
+      "worldOffsetKF4": [
+        21200.0,
+        11210.0,
+        -19425.0
+      ],
+      "worldOffset": [
+        212.0,
+        -112.1,
+        194.25
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        -2300.0
+      ],
+      "playerStart": [
+        212.0,
+        -112.1,
+        217.25
+      ],
+      "recordCount": 47,
+      "recordModelCount": 38,
+      "bbox": {
+        "min": [
+          158.488,
+          -120.604,
+          132.25
+        ],
+        "max": [
+          265.3,
+          -96.5,
+          247.552
+        ]
+      },
+      "anchor": [
+        212.0,
+        -104.55,
+        217.25
+      ],
+      "stats": {
+        "bytes": 920848,
+        "vertices": 28937,
+        "triangles": 23044,
+        "recordsUsed": 47,
+        "vifErrors": 0,
+        "windingFlipped": 11435
+      }
+    },
+    {
+      "order": 54,
+      "id": 34,
+      "file": "034.glb",
+      "name": "Mansion of Howling Winds, Interior",
+      "primaNum": 55,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 9,
+      "parent": 33,
+      "variantOf": null,
+      "localOffsetKF4": [
+        49450.0,
+        4615.0,
+        -26485.0
+      ],
+      "worldOffsetKF4": [
+        49450.0,
+        4615.0,
+        -26485.0
+      ],
+      "worldOffset": [
+        494.5,
+        -46.15,
+        264.85
+      ],
+      "playerStartLocalKF4": [
+        -550.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        489.0,
+        -46.15,
+        264.85
+      ],
+      "recordCount": 37,
+      "recordModelCount": 35,
+      "bbox": {
+        "min": [
+          456.5,
+          -52.55,
+          220.85
+        ],
+        "max": [
+          560.5,
+          -20.15,
+          306.35
+        ]
+      },
+      "anchor": [
+        489.0,
+        -32.35,
+        264.85
+      ],
+      "stats": {
+        "bytes": 664504,
+        "vertices": 21016,
+        "triangles": 15963,
+        "recordsUsed": 37,
+        "vifErrors": 0,
+        "windingFlipped": 7473
+      }
+    },
+    {
+      "order": 55,
+      "id": 21,
+      "file": "021.glb",
+      "name": "The Ocean Fortress",
+      "primaNum": 43,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 10,
+      "parent": 27,
+      "variantOf": null,
+      "localOffsetKF4": [
+        39000.0,
+        4825.0,
+        25815.0
+      ],
+      "worldOffsetKF4": [
+        39000.0,
+        4825.0,
+        25815.0
+      ],
+      "worldOffset": [
+        390.0,
+        -48.25,
+        -258.15
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        390.0,
+        -48.25,
+        -258.15
+      ],
+      "recordCount": 73,
+      "recordModelCount": 70,
+      "bbox": {
+        "min": [
+          358.0,
+          -54.25,
+          -288.48
+        ],
+        "max": [
+          420.33,
+          -23.25,
+          -225.65
+        ]
+      },
+      "anchor": [
+        390.0,
+        -34.75,
+        -258.15
+      ],
+      "stats": {
+        "bytes": 1245208,
+        "vertices": 39368,
+        "triangles": 30171,
+        "recordsUsed": 64,
+        "vifErrors": 0,
+        "windingFlipped": 13969
+      }
+    },
+    {
+      "order": 56,
+      "id": 43,
+      "file": "043.glb",
+      "name": "The Queen's Palace, Catacombs",
+      "primaNum": 46,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 10,
+      "parent": 22,
+      "variantOf": null,
+      "localOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffset": [
+        98.0,
+        -41.25,
+        -83.15
+      ],
+      "playerStartLocalKF4": [
+        -2400.0,
+        0.0,
+        5200.0
+      ],
+      "playerStart": [
+        74.0,
+        -41.25,
+        -135.15
+      ],
+      "recordCount": 20,
+      "recordModelCount": 18,
+      "bbox": {
+        "min": [
+          34.75,
+          -49.25,
+          -182.9
+        ],
+        "max": [
+          127.0,
+          -35.75,
+          -25.15
+        ]
+      },
+      "anchor": [
+        74.0,
+        -35.25,
+        -135.15
+      ],
+      "stats": {
+        "bytes": 406556,
+        "vertices": 12731,
+        "triangles": 10260,
+        "recordsUsed": 20,
+        "vifErrors": 0,
+        "windingFlipped": 4898
+      }
+    },
+    {
+      "order": 57,
+      "id": 23,
+      "file": "023.glb",
+      "name": "The Widda Queen's Lair",
+      "primaNum": 47,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 10,
+      "parent": 22,
+      "variantOf": null,
+      "localOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffsetKF4": [
+        9800.0,
+        4125.0,
+        8315.0
+      ],
+      "worldOffset": [
+        98.0,
+        -41.25,
+        -83.15
+      ],
+      "playerStartLocalKF4": [
+        -1300.0,
+        1800.0,
+        -4000.0
+      ],
+      "playerStart": [
+        85.0,
+        -59.25,
+        -43.15
+      ],
+      "recordCount": 25,
+      "recordModelCount": 24,
+      "bbox": {
+        "min": [
+          48.0,
+          -64.75,
+          -106.15
+        ],
+        "max": [
+          127.5,
+          -41.75,
+          -0.15
+        ]
+      },
+      "anchor": [
+        85.0,
+        -49.25,
+        -43.15
+      ],
+      "stats": {
+        "bytes": 493508,
+        "vertices": 15494,
+        "triangles": 12323,
+        "recordsUsed": 25,
+        "vifErrors": 0,
+        "windingFlipped": 5765
+      }
+    },
+    {
+      "order": 58,
+      "id": 25,
+      "file": "025.glb",
+      "name": "The Fire Lord's Domain",
+      "primaNum": 31,
+      "zone": "Cliffs, Forge & Lava",
+      "zoneColor": "#cf744c",
+      "component": 0,
+      "depth": 10,
+      "parent": 24,
+      "variantOf": null,
+      "localOffsetKF4": [
+        9500.0,
+        -650.0,
+        -52635.0
+      ],
+      "worldOffsetKF4": [
+        9500.0,
+        -650.0,
+        -52635.0
+      ],
+      "worldOffset": [
+        95.0,
+        6.5,
+        526.35
+      ],
+      "playerStartLocalKF4": [
+        -1280.0,
+        400.0,
+        -1500.0
+      ],
+      "playerStart": [
+        82.2,
+        2.5,
+        541.35
+      ],
+      "recordCount": 73,
+      "recordModelCount": 66,
+      "bbox": {
+        "min": [
+          6.16,
+          1.19,
+          500.42
+        ],
+        "max": [
+          93.16,
+          46.03,
+          655.21
+        ]
+      },
+      "anchor": [
+        82.2,
+        27.61,
+        541.35
+      ],
+      "stats": {
+        "bytes": 961816,
+        "vertices": 30205,
+        "triangles": 24161,
+        "recordsUsed": 73,
+        "vifErrors": 0,
+        "windingFlipped": 11537
+      }
+    },
+    {
+      "order": 59,
+      "id": 44,
+      "file": "044.glb",
+      "name": "The Snake Dens",
+      "primaNum": 49,
+      "zone": "Ocean & Queen's Palace",
+      "zoneColor": "#4ea5a3",
+      "component": 0,
+      "depth": 10,
+      "parent": 32,
+      "variantOf": null,
+      "localOffsetKF4": [
+        3650.0,
+        4775.0,
+        3815.0
+      ],
+      "worldOffsetKF4": [
+        3650.0,
+        4775.0,
+        3815.0
+      ],
+      "worldOffset": [
+        36.5,
+        -47.75,
+        -38.15
+      ],
+      "playerStartLocalKF4": [
+        -11650.0,
+        2100.0,
+        5150.0
+      ],
+      "playerStart": [
+        -80.0,
+        -68.75,
+        -89.65
+      ],
+      "recordCount": 51,
+      "recordModelCount": 51,
+      "bbox": {
+        "min": [
+          -139.7,
+          -79.05,
+          -135.13
+        ],
+        "max": [
+          -26.56,
+          -54.8,
+          146.68
+        ]
+      },
+      "anchor": [
+        -80.0,
+        -62.75,
+        -89.65
+      ],
+      "stats": {
+        "bytes": 824020,
+        "vertices": 25779,
+        "triangles": 21117,
+        "recordsUsed": 51,
+        "vifErrors": 0,
+        "windingFlipped": 10066
+      }
+    },
+    {
+      "order": 60,
+      "id": 37,
+      "file": "037.glb",
+      "name": "The Old Battlefield",
+      "primaNum": 60,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 10,
+      "parent": 35,
+      "variantOf": null,
+      "localOffsetKF4": [
+        19600.0,
+        14060.0,
+        -22425.0
+      ],
+      "worldOffsetKF4": [
+        19600.0,
+        14060.0,
+        -22425.0
+      ],
+      "worldOffset": [
+        196.0,
+        -140.6,
+        224.25
+      ],
+      "playerStartLocalKF4": [
+        4530.0,
+        0.0,
+        6700.0
+      ],
+      "playerStart": [
+        241.3,
+        -140.6,
+        157.25
+      ],
+      "recordCount": 82,
+      "recordModelCount": 81,
+      "bbox": {
+        "min": [
+          139.06,
+          -180.6,
+          144.25
+        ],
+        "max": [
+          276.91,
+          -110.6,
+          315.6
+        ]
+      },
+      "anchor": [
+        241.3,
+        -134.6,
+        157.25
+      ],
+      "stats": {
+        "bytes": 1240884,
+        "vertices": 39145,
+        "triangles": 30451,
+        "recordsUsed": 82,
+        "vifErrors": 0,
+        "windingFlipped": 14191
+      }
+    },
+    {
+      "order": 61,
+      "id": 36,
+      "file": "036.glb",
+      "name": "The Underground Jail",
+      "primaNum": 61,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 11,
+      "parent": 37,
+      "variantOf": null,
+      "localOffsetKF4": [
+        25800.0,
+        14060.0,
+        -23625.0
+      ],
+      "worldOffsetKF4": [
+        25800.0,
+        14060.0,
+        -23625.0
+      ],
+      "worldOffset": [
+        258.0,
+        -140.6,
+        236.25
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "playerStart": [
+        258.0,
+        -140.6,
+        236.25
+      ],
+      "recordCount": 74,
+      "recordModelCount": 50,
+      "bbox": {
+        "min": [
+          219.7,
+          -146.9,
+          183.95
+        ],
+        "max": [
+          338.5,
+          -133.4,
+          288.55
+        ]
+      },
+      "anchor": [
+        258.0,
+        -134.6,
+        236.25
+      ],
+      "stats": {
+        "bytes": 1062636,
+        "vertices": 33884,
+        "triangles": 24413,
+        "recordsUsed": 74,
+        "vifErrors": 0,
+        "windingFlipped": 11111
+      }
+    },
+    {
+      "order": 62,
+      "id": 38,
+      "file": "038.glb",
+      "name": "The Dark Sanctuary",
+      "primaNum": 62,
+      "zone": "Wind Mansion & Dark Sanctuary",
+      "zoneColor": "#9a7ab8",
+      "component": 0,
+      "depth": 11,
+      "parent": 37,
+      "variantOf": null,
+      "localOffsetKF4": [
+        6744.0,
+        13860.0,
+        -22525.0
+      ],
+      "worldOffsetKF4": [
+        6744.0,
+        13860.0,
+        -22525.0
+      ],
+      "worldOffset": [
+        67.44,
+        -138.6,
+        225.25
+      ],
+      "playerStartLocalKF4": [
+        6050.0,
+        0.0,
+        -40.0
+      ],
+      "playerStart": [
+        127.94,
+        -138.6,
+        225.65
+      ],
+      "recordCount": 21,
+      "recordModelCount": 16,
+      "bbox": {
+        "min": [
+          35.5,
+          -198.65,
+          191.21
+        ],
+        "max": [
+          151.53,
+          -78.6,
+          259.29
+        ]
+      },
+      "anchor": [
+        127.94,
+        -132.6,
+        225.65
+      ],
+      "stats": {
+        "bytes": 528716,
+        "vertices": 16657,
+        "triangles": 12949,
+        "recordsUsed": 21,
+        "vifErrors": 0,
+        "windingFlipped": 6019
+      }
+    },
+    {
+      "order": 63,
+      "id": 39,
+      "file": "039.glb",
+      "name": "The Dark Reality, Entrance",
+      "primaNum": 63,
+      "zone": "Dark Reality",
+      "zoneColor": "#b85c7e",
+      "component": 1,
+      "depth": 0,
+      "parent": null,
+      "variantOf": null,
+      "localOffsetKF4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldOffsetKF4": [
+        87450.0,
+        0.0,
+        -13636.45
+      ],
+      "worldOffset": [
+        874.5,
+        -0.0,
+        136.3645
+      ],
+      "playerStartLocalKF4": [
+        -2800.0,
+        0.0,
+        -6800.0
+      ],
+      "playerStart": [
+        846.5,
+        -0.0,
+        204.3645
+      ],
+      "recordCount": 80,
+      "recordModelCount": 80,
+      "bbox": {
+        "min": [
+          833.74,
+          -0.11,
+          19.754
+        ],
+        "max": [
+          907.87,
+          15.89,
+          217.684
+        ]
+      },
+      "anchor": [
+        846.5,
+        11.89,
+        204.36
+      ],
+      "stats": {
+        "bytes": 1034672,
+        "vertices": 32388,
+        "triangles": 26478,
+        "recordsUsed": 80,
+        "vifErrors": 0,
+        "windingFlipped": 12543
+      }
+    },
+    {
+      "order": 64,
+      "id": 40,
+      "file": "040.glb",
+      "name": "The Dark Reality, Conclusion",
+      "primaNum": 64,
+      "zone": "Dark Reality",
+      "zoneColor": "#b85c7e",
+      "component": 1,
+      "depth": 1,
+      "parent": 39,
+      "variantOf": null,
+      "localOffsetKF4": [
+        1600.0,
+        0.0,
+        15000.0
+      ],
+      "worldOffsetKF4": [
+        89050.0,
+        0.0,
+        1363.55
+      ],
+      "worldOffset": [
+        890.5,
+        -0.0,
+        -13.6355
+      ],
+      "playerStartLocalKF4": [
+        0.0,
+        0.0,
+        -3000.0
+      ],
+      "playerStart": [
+        890.5,
+        -0.0,
+        16.3645
+      ],
+      "recordCount": 14,
+      "recordModelCount": 14,
+      "bbox": {
+        "min": [
+          813.12,
+          -14.97,
+          -69.335
+        ],
+        "max": [
+          955.57,
+          26.03,
+          26.024
+        ]
+      },
+      "anchor": [
+        890.5,
+        9.53,
+        16.36
+      ],
+      "stats": {
+        "bytes": 745900,
+        "vertices": 23303,
+        "triangles": 19230,
+        "recordsUsed": 14,
+        "vifErrors": 0,
+        "windingFlipped": 9159
+      }
+    }
+  ],
+  "links": [
+    {
+      "a": 0,
+      "b": 29,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 0,
+      "b": 96,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 0,
+      "b": 99,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 2,
+      "b": 96,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 4,
+      "b": 99,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 5,
+      "b": 12,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 5,
+      "b": 95,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 3.0
+    },
+    {
+      "a": 5,
+      "b": 98,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 6,
+      "b": 13,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 6,
+      "b": 30,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 6,
+      "b": 42,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 7,
+      "b": 41,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 7,
+      "b": 100,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 8,
+      "b": 99,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 11,
+      "b": 12,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 12,
+      "b": 15,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 13,
+      "b": 14,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 13,
+      "b": 103,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 15,
+      "b": 100,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 17,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 18,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 19,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 20,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 102,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 16,
+      "b": 105,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 1.75
+    },
+    {
+      "a": 17,
+      "b": 20,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 17,
+      "b": 24,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 18,
+      "b": 20,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 18,
+      "b": 24,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 19,
+      "b": 20,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 19,
+      "b": 24,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 21,
+      "b": 27,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 22,
+      "b": 23,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 22,
+      "b": 26,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 22,
+      "b": 32,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 7.5
+    },
+    {
+      "a": 22,
+      "b": 43,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 23,
+      "b": 32,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 7.5
+    },
+    {
+      "a": 24,
+      "b": 25,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 26,
+      "b": 27,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 26,
+      "b": 28,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 26,
+      "b": 31,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 27,
+      "b": 28,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 29,
+      "b": 96,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 1.75
+    },
+    {
+      "a": 31,
+      "b": 101,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 31,
+      "b": 111,
+      "isTreeEdge": false,
+      "isSeam": true,
+      "seamErrorMeters": 2.0
+    },
+    {
+      "a": 32,
+      "b": 44,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 32,
+      "b": 113,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 33,
+      "b": 34,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 33,
+      "b": 115,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 35,
+      "b": 37,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 35,
+      "b": 112,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 36,
+      "b": 37,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 37,
+      "b": 38,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 39,
+      "b": 40,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 95,
+      "b": 96,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 95,
+      "b": 97,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 98,
+      "b": 99,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 100,
+      "b": 101,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 100,
+      "b": 102,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 100,
+      "b": 105,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 100,
+      "b": 107,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 102,
+      "b": 103,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 102,
+      "b": 104,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 104,
+      "b": 105,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 105,
+      "b": 106,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 105,
+      "b": 108,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 107,
+      "b": 108,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 107,
+      "b": 109,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 107,
+      "b": 111,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 107,
+      "b": 115,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 109,
+      "b": 110,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 109,
+      "b": 111,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 111,
+      "b": 113,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 112,
+      "b": 113,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 112,
+      "b": 115,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 113,
+      "b": 114,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 115,
+      "b": 116,
+      "isTreeEdge": true,
+      "isSeam": false,
+      "seamErrorMeters": 0.0
+    },
+    {
+      "a": 38,
+      "b": 39,
+      "isTreeEdge": false,
+      "isSeam": false,
+      "isWarp": true,
+      "seamErrorMeters": 0.0
+    }
+  ],
+  "worldBounds": {
+    "min": [
+      -328.0,
+      -198.65,
+      -300.88
+    ],
+    "max": [
+      560.5,
+      220.32,
+      655.21
+    ]
+  },
+  "totals": {
+    "maps": 64,
+    "bytes": 55750196,
+    "vertices": 1753750,
+    "triangles": 1386178,
+    "vifErrors": 0
+  }
+}

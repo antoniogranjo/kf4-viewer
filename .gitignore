@@ -1,0 +1,25 @@
+# Reference repo & extracted game data (never commit copyrighted assets)
+/ref/
+/data/
+
+# Generated 3D assets (anywhere in repo, including /web/maps/)
+*.glb
+*.gltf
+*.bin
+
+# Raw game files & dumps
+*.iso
+*.ISO
+*.dat
+*.DAT
+*.map
+*.MAP
+
+# Python / OS / IDE noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
