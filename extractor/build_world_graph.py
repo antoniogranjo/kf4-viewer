@@ -308,7 +308,12 @@ def build_world_graph(iso_path: Path = DEFAULT_ISO_PATH, use_cache: bool = True)
 
 
 if __name__ == "__main__":
-    g = build_world_graph()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Analyze KF4 map connectivity and build world graph")
+    parser.add_argument("--iso", type=Path, default=DEFAULT_ISO_PATH, help="Path to KingsField_AncientCity.ISO")
+    args = parser.parse_args()
+    g = build_world_graph(args.iso)
     print(f"World graph built: {len(g['maps'])} maps, {len(g['components'])} components, {len(g['seams'])} loop seams.")
     print(f"Wrote: {DATA_DIR / 'world_graph.json'}")
     print(f"Wrote: {WEB_DIR / 'landmarks.json'}")

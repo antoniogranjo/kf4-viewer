@@ -24,22 +24,38 @@
       <button id="btn-sidebar" class="icon-btn" title="Toggle Map List (Tab)">☰</button>
       <div>
         <h1>KF4 World Viewer</h1>
-        <p id="status-line">Loading test room…</p>
+        <p id="status-line">Initializing…</p>
       </div>
     </div>
     <div class="mode-switch">
-      <button id="btn-mode-single" class="active" title="Load ./test_room.glb (099.map)">Test Room (099)</button>
-      <button id="btn-mode-world" title="Stream all interconnected maps in BFS extraction order">Full World (60+)</button>
+      <button id="btn-mode-world" class="active" title="Stream all interconnected maps in BFS extraction order">Full World</button>
+      <button id="btn-mode-single" title="Load ./test_room.glb (099.map)">Test Room (099)</button>
     </div>
   </header>
 
   <!-- Top-right compact controls -->
   <aside id="hud-controls">
     <div class="ctrl-row">
+      <label for="sel-viewpoint">Viewpoint</label>
+      <select id="sel-viewpoint">
+        <option value="overview">Whole World Overview</option>
+        <option value="approach">Palace of Oath (099)</option>
+        <option value="tower">Central Tower Spine (100/107/112)</option>
+        <option value="village">Village, Mines &amp; Cemetery</option>
+        <option value="forest">Holy Forest &amp; King's Throne</option>
+        <option value="forge">Forge &amp; Lava Caverns</option>
+        <option value="ocean">Ocean Fortress &amp; Queen's Palace</option>
+        <option value="wind">Wind Mansion &amp; Dark Sanctuary</option>
+        <option value="dark">The Dark Reality (039/040)</option>
+      </select>
+    </div>
+
+    <div class="ctrl-row">
       <label for="sel-shading">Shading</label>
       <select id="sel-shading">
-        <option value="vertex">Vertex Color</option>
         <option value="zone">Zone Color</option>
+        <option value="elevation">Elevation</option>
+        <option value="vertex">Vertex Color</option>
         <option value="clay">Clay Maquette</option>
         <option value="wire">Wireframe</option>
       </select>
@@ -47,14 +63,22 @@
 
     <div class="ctrl-row toggle-group">
       <button id="btn-side" class="chip active" title="Toggle DoubleSide vs FrontSide cutaway">Double-Sided</button>
+      <button id="btn-objects" class="chip active" title="Toggle static architectural MapObjects (doors, bridges, altars)">Objects</button>
       <button id="btn-grid" class="chip active" title="Toggle 10m grid &amp; axes">Grid</button>
-      <button id="btn-labels" class="chip active" title="Toggle floating landmark labels">Labels</button>
-      <button id="btn-links" class="chip" title="Toggle map connection graph (amber = seam)">Links</button>
+      <button id="btn-labels" class="chip active" title="Toggle floating area labels">Labels</button>
+      <button id="btn-pois" class="chip active" title="Toggle Save Point &amp; Boss markers">POIs</button>
+      <button id="btn-links" class="chip" title="Toggle map connection graph (amber = seam, pink = warp)">Links</button>
     </div>
 
-    <div id="world-extras" class="ctrl-row toggle-group hidden">
+    <div id="world-extras" class="ctrl-row toggle-group">
       <button id="btn-dark" class="chip" title="Toggle Dark Reality finale (039, 040)">Dark Reality</button>
       <button id="btn-variants" class="chip" title="Toggle Forge story variants (018, 019)">Forge Variants</button>
+    </div>
+
+    <div id="elev-legend" class="hidden">
+      <span class="leg-val">-190m</span>
+      <span class="leg-bar"></span>
+      <span class="leg-val">+210m</span>
     </div>
 
     <div class="ctrl-block">
@@ -78,12 +102,13 @@
   </aside>
 
   <!-- Collapsible left sidebar -->
-  <nav id="sidebar" class="collapsed">
+  <nav id="sidebar">
     <div class="sidebar-head">
-      <input id="search-maps" type="search" placeholder="Filter maps or zones…" />
+      <input id="search-maps" type="search" placeholder="Filter maps, zones, POIs…" />
       <div class="sidebar-actions">
         <button id="btn-show-all" class="mini-btn">All</button>
         <button id="btn-hide-all" class="mini-btn">None</button>
+        <button id="btn-clear-solo" class="mini-btn hidden">Exit Solo</button>
       </div>
     </div>
     <div id="map-list"></div>
@@ -91,8 +116,8 @@
 
   <!-- Bottom readout -->
   <footer id="hud-bottom">
-    <span id="stats-readout">Verts: — · Tris: — · Bounds: —</span>
-    <span class="hint">LMB orbit · RMB pan · Scroll zoom · WASD/QE fly · Shift fast · R reset</span>
+    <span id="stats-readout">Verts: — · Tris: —</span>
+    <span class="hint">LMB orbit · RMB pan · Scroll zoom · WASD/QE fly · Shift fast · R reset · Tab list</span>
   </footer>
 
   <script type="module" src="./viewer.js"></script>

@@ -239,9 +239,15 @@
         127.33
       ],
       "stats": {
-        "bytes": 1125396,
-        "vertices": 35536,
-        "triangles": 27439,
+        "bytes": 701392,
+        "meshes": 2,
+        "vertices": 18791,
+        "archVerts": 16084,
+        "objVerts": 2707,
+        "triangles": 31973,
+        "archTris": 27439,
+        "objTris": 4534,
+        "objectsUsed": 15,
         "recordsUsed": 90,
         "vifErrors": 0,
         "windingFlipped": 12659
@@ -304,9 +310,15 @@
         88.0
       ],
       "stats": {
-        "bytes": 1481392,
-        "vertices": 46666,
-        "triangles": 36692,
+        "bytes": 1121608,
+        "meshes": 2,
+        "vertices": 30493,
+        "archVerts": 21919,
+        "objVerts": 8574,
+        "triangles": 49348,
+        "archTris": 36692,
+        "objTris": 12656,
+        "objectsUsed": 43,
         "recordsUsed": 69,
         "vifErrors": 0,
         "windingFlipped": 17180
@@ -369,9 +381,15 @@
         109.0
       ],
       "stats": {
-        "bytes": 882664,
-        "vertices": 27596,
-        "triangles": 22726,
+        "bytes": 702884,
+        "meshes": 2,
+        "vertices": 19217,
+        "archVerts": 13692,
+        "objVerts": 5525,
+        "triangles": 30309,
+        "archTris": 22726,
+        "objTris": 7583,
+        "objectsUsed": 51,
         "recordsUsed": 26,
         "vifErrors": 0,
         "windingFlipped": 10964
@@ -434,9 +452,15 @@
         -6.0
       ],
       "stats": {
-        "bytes": 839876,
-        "vertices": 26622,
-        "triangles": 19968,
+        "bytes": 710560,
+        "meshes": 2,
+        "vertices": 19580,
+        "archVerts": 12200,
+        "objVerts": 7380,
+        "triangles": 29953,
+        "archTris": 19968,
+        "objTris": 9985,
+        "objectsUsed": 43,
         "recordsUsed": 70,
         "vifErrors": 0,
         "windingFlipped": 9163
@@ -499,9 +523,15 @@
         21.0
       ],
       "stats": {
-        "bytes": 1194852,
-        "vertices": 37356,
-        "triangles": 30831,
+        "bytes": 899888,
+        "meshes": 2,
+        "vertices": 24594,
+        "archVerts": 19786,
+        "objVerts": 4808,
+        "triangles": 38940,
+        "archTris": 30831,
+        "objTris": 8109,
+        "objectsUsed": 42,
         "recordsUsed": 139,
         "vifErrors": 0,
         "windingFlipped": 15042
@@ -564,9 +594,15 @@
         118.75
       ],
       "stats": {
-        "bytes": 317468,
-        "vertices": 9963,
-        "triangles": 7880,
+        "bytes": 458536,
+        "meshes": 2,
+        "vertices": 12704,
+        "archVerts": 4499,
+        "objVerts": 8205,
+        "triangles": 18896,
+        "archTris": 7880,
+        "objTris": 11016,
+        "objectsUsed": 50,
         "recordsUsed": 28,
         "vifErrors": 0,
         "windingFlipped": 3745
@@ -629,9 +665,15 @@
         67.7
       ],
       "stats": {
-        "bytes": 416296,
-        "vertices": 12958,
-        "triangles": 10862,
+        "bytes": 235848,
+        "meshes": 2,
+        "vertices": 6167,
+        "archVerts": 5819,
+        "objVerts": 348,
+        "triangles": 11196,
+        "archTris": 10862,
+        "objTris": 334,
+        "objectsUsed": 4,
         "recordsUsed": 13,
         "vifErrors": 0,
         "windingFlipped": 5204
@@ -694,9 +736,15 @@
         25.75
       ],
       "stats": {
-        "bytes": 908592,
-        "vertices": 28909,
-        "triangles": 21125,
+        "bytes": 566296,
+        "meshes": 2,
+        "vertices": 15449,
+        "archVerts": 13301,
+        "objVerts": 2148,
+        "triangles": 24499,
+        "archTris": 21125,
+        "objTris": 3374,
+        "objectsUsed": 10,
         "recordsUsed": 41,
         "vifErrors": 0,
         "windingFlipped": 9727
@@ -759,9 +807,15 @@
         -39.0
       ],
       "stats": {
-        "bytes": 645188,
-        "vertices": 20125,
-        "triangles": 16758,
+        "bytes": 573272,
+        "meshes": 2,
+        "vertices": 15684,
+        "archVerts": 10269,
+        "objVerts": 5415,
+        "triangles": 24601,
+        "archTris": 16758,
+        "objTris": 7843,
+        "objectsUsed": 49,
         "recordsUsed": 45,
         "vifErrors": 0,
         "windingFlipped": 8022
@@ -824,9 +878,15 @@
         212.8
       ],
       "stats": {
-        "bytes": 1232940,
-        "vertices": 38683,
-        "triangles": 31207,
+        "bytes": 987452,
+        "meshes": 2,
+        "vertices": 26206,
+        "archVerts": 16954,
+        "objVerts": 9252,
+        "triangles": 46282,
+        "archTris": 31207,
+        "objTris": 15075,
+        "objectsUsed": 56,
         "recordsUsed": 91,
         "vifErrors": 0,
         "windingFlipped": 14605
@@ -889,9 +949,15 @@
         86.75
       ],
       "stats": {
-        "bytes": 858696,
-        "vertices": 27206,
-        "triangles": 20466,
+        "bytes": 792800,
+        "meshes": 2,
+        "vertices": 21644,
+        "archVerts": 11319,
+        "objVerts": 10325,
+        "triangles": 34363,
+        "archTris": 20466,
+        "objTris": 13897,
+        "objectsUsed": 73,
         "recordsUsed": 49,
         "vifErrors": 0,
         "windingFlipped": 9519
@@ -954,9 +1020,15 @@
         125.85
       ],
       "stats": {
-        "bytes": 862176,
-        "vertices": 27169,
-        "triangles": 21226,
+        "bytes": 895156,
+        "meshes": 2,
+        "vertices": 24498,
+        "archVerts": 11368,
+        "objVerts": 13130,
+        "triangles": 38591,
+        "archTris": 21226,
+        "objTris": 17365,
+        "objectsUsed": 102,
         "recordsUsed": 51,
         "vifErrors": 0,
         "windingFlipped": 9988
@@ -1019,9 +1091,15 @@
         9.75
       ],
       "stats": {
-        "bytes": 125336,
-        "vertices": 3884,
-        "triangles": 3210,
+        "bytes": 167088,
+        "meshes": 2,
+        "vertices": 4568,
+        "archVerts": 1893,
+        "objVerts": 2675,
+        "triangles": 6933,
+        "archTris": 3210,
+        "objTris": 3723,
+        "objectsUsed": 22,
         "recordsUsed": 16,
         "vifErrors": 0,
         "windingFlipped": 1549
@@ -1084,9 +1162,15 @@
         81.85
       ],
       "stats": {
-        "bytes": 84472,
-        "vertices": 2630,
-        "triangles": 2048,
+        "bytes": 162912,
+        "meshes": 2,
+        "vertices": 4367,
+        "archVerts": 1228,
+        "objVerts": 3139,
+        "triangles": 7145,
+        "archTris": 2048,
+        "objTris": 5097,
+        "objectsUsed": 16,
         "recordsUsed": 6,
         "vifErrors": 0,
         "windingFlipped": 980
@@ -1149,9 +1233,15 @@
         170.85
       ],
       "stats": {
-        "bytes": 824516,
-        "vertices": 26086,
-        "triangles": 19812,
+        "bytes": 862824,
+        "meshes": 2,
+        "vertices": 23151,
+        "archVerts": 10883,
+        "objVerts": 12268,
+        "triangles": 39260,
+        "archTris": 19812,
+        "objTris": 19448,
+        "objectsUsed": 105,
         "recordsUsed": 43,
         "vifErrors": 0,
         "windingFlipped": 9185
@@ -1214,9 +1304,15 @@
         169.85
       ],
       "stats": {
-        "bytes": 1234496,
-        "vertices": 39050,
-        "triangles": 29806,
+        "bytes": 1286320,
+        "meshes": 2,
+        "vertices": 34996,
+        "archVerts": 16916,
+        "objVerts": 18080,
+        "triangles": 56548,
+        "archTris": 29806,
+        "objTris": 26742,
+        "objectsUsed": 115,
         "recordsUsed": 72,
         "vifErrors": 0,
         "windingFlipped": 13937
@@ -1279,9 +1375,15 @@
         102.85
       ],
       "stats": {
-        "bytes": 484412,
-        "vertices": 15297,
-        "triangles": 11687,
+        "bytes": 563944,
+        "meshes": 2,
+        "vertices": 15550,
+        "archVerts": 7931,
+        "objVerts": 7619,
+        "triangles": 23662,
+        "archTris": 11687,
+        "objTris": 11975,
+        "objectsUsed": 70,
         "recordsUsed": 27,
         "vifErrors": 0,
         "windingFlipped": 5401
@@ -1344,9 +1446,15 @@
         283.85
       ],
       "stats": {
-        "bytes": 935524,
-        "vertices": 29549,
-        "triangles": 22734,
+        "bytes": 735944,
+        "meshes": 2,
+        "vertices": 20013,
+        "archVerts": 14240,
+        "objVerts": 5773,
+        "triangles": 32242,
+        "archTris": 22734,
+        "objTris": 9508,
+        "objectsUsed": 60,
         "recordsUsed": 61,
         "vifErrors": 0,
         "windingFlipped": 10642
@@ -1409,9 +1517,15 @@
         166.85
       ],
       "stats": {
-        "bytes": 656252,
-        "vertices": 20579,
-        "triangles": 16563,
+        "bytes": 785000,
+        "meshes": 2,
+        "vertices": 20765,
+        "archVerts": 9303,
+        "objVerts": 11462,
+        "triangles": 37039,
+        "archTris": 16563,
+        "objTris": 20476,
+        "objectsUsed": 83,
         "recordsUsed": 120,
         "vifErrors": 0,
         "windingFlipped": 7944
@@ -1474,9 +1588,15 @@
         249.85
       ],
       "stats": {
-        "bytes": 690088,
-        "vertices": 21781,
-        "triangles": 16788,
+        "bytes": 566940,
+        "meshes": 2,
+        "vertices": 15282,
+        "archVerts": 8970,
+        "objVerts": 6312,
+        "triangles": 25361,
+        "archTris": 16788,
+        "objTris": 8573,
+        "objectsUsed": 60,
         "recordsUsed": 52,
         "vifErrors": 0,
         "windingFlipped": 7693
@@ -1539,9 +1659,15 @@
         169.85
       ],
       "stats": {
-        "bytes": 1102796,
-        "vertices": 34972,
-        "triangles": 26208,
+        "bytes": 1040924,
+        "meshes": 2,
+        "vertices": 28326,
+        "archVerts": 14942,
+        "objVerts": 13384,
+        "triangles": 45666,
+        "archTris": 26208,
+        "objTris": 19458,
+        "objectsUsed": 101,
         "recordsUsed": 51,
         "vifErrors": 0,
         "windingFlipped": 12122
@@ -1604,9 +1730,15 @@
         22.85
       ],
       "stats": {
-        "bytes": 591328,
-        "vertices": 18459,
-        "triangles": 15277,
+        "bytes": 602708,
+        "meshes": 2,
+        "vertices": 16532,
+        "archVerts": 8156,
+        "objVerts": 8376,
+        "triangles": 25689,
+        "archTris": 15277,
+        "objTris": 10412,
+        "objectsUsed": 29,
         "recordsUsed": 44,
         "vifErrors": 0,
         "windingFlipped": 7255
@@ -1669,9 +1801,15 @@
         77.85
       ],
       "stats": {
-        "bytes": 403660,
-        "vertices": 12692,
-        "triangles": 9938,
+        "bytes": 472436,
+        "meshes": 2,
+        "vertices": 12777,
+        "archVerts": 5834,
+        "objVerts": 6943,
+        "triangles": 20879,
+        "archTris": 9938,
+        "objTris": 10941,
+        "objectsUsed": 44,
         "recordsUsed": 16,
         "vifErrors": 0,
         "windingFlipped": 4665
@@ -1734,9 +1872,15 @@
         338.35
       ],
       "stats": {
-        "bytes": 734896,
-        "vertices": 23084,
-        "triangles": 18403,
+        "bytes": 594316,
+        "meshes": 2,
+        "vertices": 15981,
+        "archVerts": 10116,
+        "objVerts": 5865,
+        "triangles": 26782,
+        "archTris": 18403,
+        "objTris": 8379,
+        "objectsUsed": 44,
         "recordsUsed": 48,
         "vifErrors": 0,
         "windingFlipped": 8614
@@ -1799,9 +1943,15 @@
         200.85
       ],
       "stats": {
-        "bytes": 273168,
-        "vertices": 8667,
-        "triangles": 6306,
+        "bytes": 363432,
+        "meshes": 2,
+        "vertices": 9946,
+        "archVerts": 3619,
+        "objVerts": 6327,
+        "triangles": 15456,
+        "archTris": 6306,
+        "objTris": 9150,
+        "objectsUsed": 51,
         "recordsUsed": 18,
         "vifErrors": 0,
         "windingFlipped": 2844
@@ -1864,9 +2014,15 @@
         216.15
       ],
       "stats": {
-        "bytes": 946604,
-        "vertices": 29753,
-        "triangles": 23665,
+        "bytes": 920980,
+        "meshes": 2,
+        "vertices": 24351,
+        "archVerts": 13218,
+        "objVerts": 11133,
+        "triangles": 43553,
+        "archTris": 23665,
+        "objTris": 19888,
+        "objectsUsed": 85,
         "recordsUsed": 152,
         "vifErrors": 0,
         "windingFlipped": 11232
@@ -1929,9 +2085,15 @@
         123.85
       ],
       "stats": {
-        "bytes": 393976,
-        "vertices": 12389,
-        "triangles": 9695,
+        "bytes": 235528,
+        "meshes": 2,
+        "vertices": 6211,
+        "archVerts": 5517,
+        "objVerts": 694,
+        "triangles": 10941,
+        "archTris": 9695,
+        "objTris": 1246,
+        "objectsUsed": 5,
         "recordsUsed": 15,
         "vifErrors": 0,
         "windingFlipped": 4543
@@ -1994,9 +2156,15 @@
         261.85
       ],
       "stats": {
-        "bytes": 174740,
-        "vertices": 5470,
-        "triangles": 4284,
+        "bytes": 553788,
+        "meshes": 2,
+        "vertices": 15571,
+        "archVerts": 2489,
+        "objVerts": 13082,
+        "triangles": 21864,
+        "archTris": 4284,
+        "objTris": 17580,
+        "objectsUsed": 99,
         "recordsUsed": 13,
         "vifErrors": 0,
         "windingFlipped": 2007
@@ -2059,9 +2227,15 @@
         232.85
       ],
       "stats": {
-        "bytes": 683020,
-        "vertices": 21512,
-        "triangles": 16816,
+        "bytes": 809364,
+        "meshes": 2,
+        "vertices": 21729,
+        "archVerts": 9034,
+        "objVerts": 12695,
+        "triangles": 36747,
+        "archTris": 16816,
+        "objTris": 19931,
+        "objectsUsed": 90,
         "recordsUsed": 49,
         "vifErrors": 0,
         "windingFlipped": 7847
@@ -2124,9 +2298,15 @@
         169.85
       ],
       "stats": {
-        "bytes": 620316,
-        "vertices": 19484,
-        "triangles": 15492,
+        "bytes": 828088,
+        "meshes": 2,
+        "vertices": 22458,
+        "archVerts": 8635,
+        "objVerts": 13823,
+        "triangles": 36590,
+        "archTris": 15492,
+        "objTris": 21098,
+        "objectsUsed": 85,
         "recordsUsed": 50,
         "vifErrors": 0,
         "windingFlipped": 7311
@@ -2189,9 +2369,15 @@
         106.85
       ],
       "stats": {
-        "bytes": 465920,
-        "vertices": 14646,
-        "triangles": 11531,
+        "bytes": 626348,
+        "meshes": 2,
+        "vertices": 17156,
+        "archVerts": 6241,
+        "objVerts": 10915,
+        "triangles": 26829,
+        "archTris": 11531,
+        "objTris": 15298,
+        "objectsUsed": 92,
         "recordsUsed": 48,
         "vifErrors": 0,
         "windingFlipped": 5407
@@ -2254,9 +2440,15 @@
         174.85
       ],
       "stats": {
-        "bytes": 603152,
-        "vertices": 18935,
-        "triangles": 15099,
+        "bytes": 682296,
+        "meshes": 2,
+        "vertices": 18092,
+        "archVerts": 7951,
+        "objVerts": 10141,
+        "triangles": 31942,
+        "archTris": 15099,
+        "objTris": 16843,
+        "objectsUsed": 63,
         "recordsUsed": 47,
         "vifErrors": 0,
         "windingFlipped": 7158
@@ -2319,9 +2511,15 @@
         -80.5
       ],
       "stats": {
-        "bytes": 1644852,
-        "vertices": 51469,
-        "triangles": 42320,
+        "bytes": 1040208,
+        "meshes": 2,
+        "vertices": 27635,
+        "archVerts": 23674,
+        "objVerts": 3961,
+        "triangles": 48643,
+        "archTris": 42320,
+        "objTris": 6323,
+        "objectsUsed": 23,
         "recordsUsed": 129,
         "vifErrors": 0,
         "windingFlipped": 20115
@@ -2384,9 +2582,15 @@
         62.75
       ],
       "stats": {
-        "bytes": 654340,
-        "vertices": 20535,
-        "triangles": 16447,
+        "bytes": 739448,
+        "meshes": 2,
+        "vertices": 20428,
+        "archVerts": 9711,
+        "objVerts": 10717,
+        "triangles": 30967,
+        "archTris": 16447,
+        "objTris": 14520,
+        "objectsUsed": 289,
         "recordsUsed": 63,
         "vifErrors": 0,
         "windingFlipped": 7766
@@ -2449,9 +2653,15 @@
         520.6
       ],
       "stats": {
-        "bytes": 1132784,
-        "vertices": 35488,
-        "triangles": 28886,
+        "bytes": 833856,
+        "meshes": 2,
+        "vertices": 22126,
+        "archVerts": 15942,
+        "objVerts": 6184,
+        "triangles": 39043,
+        "archTris": 28886,
+        "objTris": 10157,
+        "objectsUsed": 45,
         "recordsUsed": 125,
         "vifErrors": 0,
         "windingFlipped": 13741
@@ -2514,9 +2724,15 @@
         406.85
       ],
       "stats": {
-        "bytes": 1659468,
-        "vertices": 52227,
-        "triangles": 41349,
+        "bytes": 1124572,
+        "meshes": 2,
+        "vertices": 31016,
+        "archVerts": 27544,
+        "objVerts": 3472,
+        "triangles": 47496,
+        "archTris": 41349,
+        "objTris": 6147,
+        "objectsUsed": 36,
         "recordsUsed": 148,
         "vifErrors": 0,
         "windingFlipped": 19819
@@ -2579,9 +2795,15 @@
         406.55
       ],
       "stats": {
-        "bytes": 1552120,
-        "vertices": 48819,
-        "triangles": 38783,
+        "bytes": 910084,
+        "meshes": 2,
+        "vertices": 24117,
+        "archVerts": 21853,
+        "objVerts": 2264,
+        "triangles": 42795,
+        "archTris": 38783,
+        "objTris": 4012,
+        "objectsUsed": 17,
         "recordsUsed": 91,
         "vifErrors": 0,
         "windingFlipped": 18486
@@ -2644,9 +2866,15 @@
         406.55
       ],
       "stats": {
-        "bytes": 1611504,
-        "vertices": 50707,
-        "triangles": 40195,
+        "bytes": 930792,
+        "meshes": 2,
+        "vertices": 24571,
+        "archVerts": 22257,
+        "objVerts": 2314,
+        "triangles": 44207,
+        "archTris": 40195,
+        "objTris": 4012,
+        "objectsUsed": 17,
         "recordsUsed": 92,
         "vifErrors": 0,
         "windingFlipped": 19101
@@ -2709,9 +2937,15 @@
         283.85
       ],
       "stats": {
-        "bytes": 797100,
-        "vertices": 25040,
-        "triangles": 19955,
+        "bytes": 471448,
+        "meshes": 2,
+        "vertices": 12293,
+        "archVerts": 10437,
+        "objVerts": 1856,
+        "triangles": 22893,
+        "archTris": 19955,
+        "objTris": 2938,
+        "objectsUsed": 38,
         "recordsUsed": 49,
         "vifErrors": 0,
         "windingFlipped": 9330
@@ -2774,9 +3008,15 @@
         163.85
       ],
       "stats": {
-        "bytes": 726592,
-        "vertices": 22697,
-        "triangles": 18750,
+        "bytes": 400672,
+        "meshes": 2,
+        "vertices": 10500,
+        "archVerts": 10212,
+        "objVerts": 288,
+        "triangles": 19166,
+        "archTris": 18750,
+        "objTris": 416,
+        "objectsUsed": 1,
         "recordsUsed": 28,
         "vifErrors": 0,
         "windingFlipped": 8973
@@ -2839,9 +3079,15 @@
         114.85
       ],
       "stats": {
-        "bytes": 614392,
-        "vertices": 19341,
-        "triangles": 15133,
+        "bytes": 461800,
+        "meshes": 2,
+        "vertices": 12263,
+        "archVerts": 8068,
+        "objVerts": 4195,
+        "triangles": 21419,
+        "archTris": 15133,
+        "objTris": 6286,
+        "objectsUsed": 43,
         "recordsUsed": 64,
         "vifErrors": 0,
         "windingFlipped": 6979
@@ -2904,9 +3150,15 @@
         81.85
       ],
       "stats": {
-        "bytes": 790036,
-        "vertices": 25003,
-        "triangles": 18947,
+        "bytes": 676748,
+        "meshes": 2,
+        "vertices": 18244,
+        "archVerts": 10173,
+        "objVerts": 8071,
+        "triangles": 30340,
+        "archTris": 18947,
+        "objTris": 11393,
+        "objectsUsed": 102,
         "recordsUsed": 47,
         "vifErrors": 0,
         "windingFlipped": 8641
@@ -2969,9 +3221,15 @@
         177.85
       ],
       "stats": {
-        "bytes": 1537804,
-        "vertices": 48280,
-        "triangles": 38818,
+        "bytes": 1413804,
+        "meshes": 2,
+        "vertices": 37921,
+        "archVerts": 21983,
+        "objVerts": 15938,
+        "triangles": 64627,
+        "archTris": 38818,
+        "objTris": 25809,
+        "objectsUsed": 69,
         "recordsUsed": 56,
         "vifErrors": 0,
         "windingFlipped": 18283
@@ -3034,9 +3292,15 @@
         266.85
       ],
       "stats": {
-        "bytes": 557928,
-        "vertices": 17522,
-        "triangles": 13919,
+        "bytes": 349940,
+        "meshes": 2,
+        "vertices": 9393,
+        "archVerts": 8244,
+        "objVerts": 1149,
+        "triangles": 15691,
+        "archTris": 13919,
+        "objTris": 1772,
+        "objectsUsed": 11,
         "recordsUsed": 47,
         "vifErrors": 0,
         "windingFlipped": 6524
@@ -3099,9 +3363,15 @@
         81.15
       ],
       "stats": {
-        "bytes": 793960,
-        "vertices": 25131,
-        "triangles": 19034,
+        "bytes": 942020,
+        "meshes": 2,
+        "vertices": 24937,
+        "archVerts": 10554,
+        "objVerts": 14383,
+        "triangles": 44427,
+        "archTris": 19034,
+        "objTris": 25393,
+        "objectsUsed": 98,
         "recordsUsed": 62,
         "vifErrors": 0,
         "windingFlipped": 8861
@@ -3164,9 +3434,15 @@
         -203.15
       ],
       "stats": {
-        "bytes": 1236836,
-        "vertices": 38719,
-        "triangles": 31695,
+        "bytes": 842584,
+        "meshes": 2,
+        "vertices": 22952,
+        "archVerts": 19131,
+        "objVerts": 3821,
+        "triangles": 36779,
+        "archTris": 31695,
+        "objTris": 5084,
+        "objectsUsed": 15,
         "recordsUsed": 108,
         "vifErrors": 0,
         "windingFlipped": 14968
@@ -3229,9 +3505,15 @@
         -243.15
       ],
       "stats": {
-        "bytes": 978068,
-        "vertices": 30629,
-        "triangles": 24973,
+        "bytes": 787360,
+        "meshes": 2,
+        "vertices": 21652,
+        "archVerts": 14666,
+        "objVerts": 6986,
+        "triangles": 33427,
+        "archTris": 24973,
+        "objTris": 8454,
+        "objectsUsed": 14,
         "recordsUsed": 84,
         "vifErrors": 0,
         "windingFlipped": 11791
@@ -3294,9 +3576,15 @@
         -83.15
       ],
       "stats": {
-        "bytes": 1471844,
-        "vertices": 46345,
-        "triangles": 36547,
+        "bytes": 1072580,
+        "meshes": 2,
+        "vertices": 29757,
+        "archVerts": 20325,
+        "objVerts": 9432,
+        "triangles": 44495,
+        "archTris": 36547,
+        "objTris": 7948,
+        "objectsUsed": 77,
         "recordsUsed": 97,
         "vifErrors": 0,
         "windingFlipped": 17224
@@ -3359,9 +3647,15 @@
         110.15
       ],
       "stats": {
-        "bytes": 1670032,
-        "vertices": 52659,
-        "triangles": 41155,
+        "bytes": 940328,
+        "meshes": 2,
+        "vertices": 25002,
+        "archVerts": 23473,
+        "objVerts": 1529,
+        "triangles": 43843,
+        "archTris": 41155,
+        "objTris": 2688,
+        "objectsUsed": 9,
         "recordsUsed": 243,
         "vifErrors": 0,
         "windingFlipped": 19302
@@ -3424,9 +3718,15 @@
         484.35
       ],
       "stats": {
-        "bytes": 752724,
-        "vertices": 23445,
-        "triangles": 19736,
+        "bytes": 449508,
+        "meshes": 2,
+        "vertices": 11562,
+        "archVerts": 9915,
+        "objVerts": 1647,
+        "triangles": 22518,
+        "archTris": 19736,
+        "objTris": 2782,
+        "objectsUsed": 13,
         "recordsUsed": 42,
         "vifErrors": 0,
         "windingFlipped": 9399
@@ -3489,9 +3789,15 @@
         -7.65
       ],
       "stats": {
-        "bytes": 1548176,
-        "vertices": 48487,
-        "triangles": 39624,
+        "bytes": 1078752,
+        "meshes": 2,
+        "vertices": 28613,
+        "archVerts": 21219,
+        "objVerts": 7394,
+        "triangles": 50664,
+        "archTris": 39624,
+        "objTris": 11040,
+        "objectsUsed": 45,
         "recordsUsed": 75,
         "vifErrors": 0,
         "windingFlipped": 18749
@@ -3554,9 +3860,15 @@
         182.85
       ],
       "stats": {
-        "bytes": 1096160,
-        "vertices": 34592,
-        "triangles": 26810,
+        "bytes": 777660,
+        "meshes": 2,
+        "vertices": 20985,
+        "archVerts": 16538,
+        "objVerts": 4447,
+        "triangles": 34806,
+        "archTris": 26810,
+        "objTris": 7996,
+        "objectsUsed": 18,
         "recordsUsed": 59,
         "vifErrors": 0,
         "windingFlipped": 12497
@@ -3619,9 +3931,15 @@
         217.25
       ],
       "stats": {
-        "bytes": 920848,
-        "vertices": 28937,
-        "triangles": 23044,
+        "bytes": 624164,
+        "meshes": 2,
+        "vertices": 16793,
+        "archVerts": 13483,
+        "objVerts": 3310,
+        "triangles": 28091,
+        "archTris": 23044,
+        "objTris": 5047,
+        "objectsUsed": 15,
         "recordsUsed": 47,
         "vifErrors": 0,
         "windingFlipped": 11435
@@ -3684,9 +4002,15 @@
         264.85
       ],
       "stats": {
-        "bytes": 664504,
-        "vertices": 21016,
-        "triangles": 15963,
+        "bytes": 697524,
+        "meshes": 2,
+        "vertices": 18253,
+        "archVerts": 8801,
+        "objVerts": 9452,
+        "triangles": 33759,
+        "archTris": 15963,
+        "objTris": 17796,
+        "objectsUsed": 40,
         "recordsUsed": 37,
         "vifErrors": 0,
         "windingFlipped": 7473
@@ -3749,9 +4073,15 @@
         -258.15
       ],
       "stats": {
-        "bytes": 1245208,
-        "vertices": 39368,
-        "triangles": 30171,
+        "bytes": 923096,
+        "meshes": 2,
+        "vertices": 25298,
+        "archVerts": 18576,
+        "objVerts": 6722,
+        "triangles": 39648,
+        "archTris": 30171,
+        "objTris": 9477,
+        "objectsUsed": 58,
         "recordsUsed": 64,
         "vifErrors": 0,
         "windingFlipped": 13969
@@ -3814,9 +4144,15 @@
         -135.15
       ],
       "stats": {
-        "bytes": 406556,
-        "vertices": 12731,
-        "triangles": 10260,
+        "bytes": 725272,
+        "meshes": 2,
+        "vertices": 20723,
+        "archVerts": 6221,
+        "objVerts": 14502,
+        "triangles": 27271,
+        "archTris": 10260,
+        "objTris": 17011,
+        "objectsUsed": 47,
         "recordsUsed": 20,
         "vifErrors": 0,
         "windingFlipped": 4898
@@ -3879,9 +4215,15 @@
         -43.15
       ],
       "stats": {
-        "bytes": 493508,
-        "vertices": 15494,
-        "triangles": 12323,
+        "bytes": 523852,
+        "meshes": 2,
+        "vertices": 14314,
+        "archVerts": 6920,
+        "objVerts": 7394,
+        "triangles": 22539,
+        "archTris": 12323,
+        "objTris": 10216,
+        "objectsUsed": 33,
         "recordsUsed": 25,
         "vifErrors": 0,
         "windingFlipped": 5765
@@ -3944,9 +4286,15 @@
         541.35
       ],
       "stats": {
-        "bytes": 961816,
-        "vertices": 30205,
-        "triangles": 24161,
+        "bytes": 577808,
+        "meshes": 2,
+        "vertices": 15534,
+        "archVerts": 14307,
+        "objVerts": 1227,
+        "triangles": 26025,
+        "archTris": 24161,
+        "objTris": 1864,
+        "objectsUsed": 13,
         "recordsUsed": 73,
         "vifErrors": 0,
         "windingFlipped": 11537
@@ -4009,9 +4357,15 @@
         -89.65
       ],
       "stats": {
-        "bytes": 824020,
-        "vertices": 25779,
-        "triangles": 21117,
+        "bytes": 606560,
+        "meshes": 2,
+        "vertices": 16488,
+        "archVerts": 13032,
+        "objVerts": 3456,
+        "triangles": 26525,
+        "archTris": 21117,
+        "objTris": 5408,
+        "objectsUsed": 25,
         "recordsUsed": 51,
         "vifErrors": 0,
         "windingFlipped": 10066
@@ -4074,9 +4428,15 @@
         157.25
       ],
       "stats": {
-        "bytes": 1240884,
-        "vertices": 39145,
-        "triangles": 30451,
+        "bytes": 730484,
+        "meshes": 2,
+        "vertices": 19338,
+        "archVerts": 17137,
+        "objVerts": 2201,
+        "triangles": 34361,
+        "archTris": 30451,
+        "objTris": 3910,
+        "objectsUsed": 22,
         "recordsUsed": 82,
         "vifErrors": 0,
         "windingFlipped": 14191
@@ -4139,9 +4499,15 @@
         236.25
       ],
       "stats": {
-        "bytes": 1062636,
-        "vertices": 33884,
-        "triangles": 24413,
+        "bytes": 644252,
+        "meshes": 2,
+        "vertices": 17193,
+        "archVerts": 13882,
+        "objVerts": 3311,
+        "triangles": 29641,
+        "archTris": 24413,
+        "objTris": 5228,
+        "objectsUsed": 54,
         "recordsUsed": 74,
         "vifErrors": 0,
         "windingFlipped": 11111
@@ -4204,9 +4570,15 @@
         225.65
       ],
       "stats": {
-        "bytes": 528716,
-        "vertices": 16657,
-        "triangles": 12949,
+        "bytes": 487540,
+        "meshes": 2,
+        "vertices": 12838,
+        "archVerts": 7080,
+        "objVerts": 5758,
+        "triangles": 23118,
+        "archTris": 12949,
+        "objTris": 10169,
+        "objectsUsed": 20,
         "recordsUsed": 21,
         "vifErrors": 0,
         "windingFlipped": 6019
@@ -4269,9 +4641,15 @@
         204.36
       ],
       "stats": {
-        "bytes": 1034672,
-        "vertices": 32388,
+        "bytes": 600504,
+        "meshes": 1,
+        "vertices": 16310,
+        "archVerts": 16310,
+        "objVerts": 0,
         "triangles": 26478,
+        "archTris": 26478,
+        "objTris": 0,
+        "objectsUsed": 0,
         "recordsUsed": 80,
         "vifErrors": 0,
         "windingFlipped": 12543
@@ -4334,9 +4712,15 @@
         16.36
       ],
       "stats": {
-        "bytes": 745900,
-        "vertices": 23303,
-        "triangles": 19230,
+        "bytes": 623660,
+        "meshes": 2,
+        "vertices": 17017,
+        "archVerts": 11596,
+        "objVerts": 5421,
+        "triangles": 26993,
+        "archTris": 19230,
+        "objTris": 7763,
+        "objectsUsed": 2,
         "recordsUsed": 14,
         "vifErrors": 0,
         "windingFlipped": 9159
@@ -4918,11 +5302,360 @@
       655.21
     ]
   },
+  "pois": [
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 99,
+      "component": 0,
+      "position": [
+        51.0,
+        2.1,
+        46.8
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 0,
+      "component": 0,
+      "position": [
+        -127.7,
+        -1.5,
+        42.3
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 5,
+      "component": 0,
+      "position": [
+        -19.0,
+        -5.5,
+        29.75
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Giant Spider",
+      "mapId": 5,
+      "component": 0,
+      "position": [
+        0.0,
+        -3.34,
+        25.75
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 15,
+      "component": 0,
+      "position": [
+        88.8,
+        -11.5,
+        139.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 100,
+      "component": 0,
+      "position": [
+        210.0,
+        0.25,
+        166.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 102,
+      "component": 0,
+      "position": [
+        287.3,
+        -14.5,
+        282.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 107,
+      "component": 0,
+      "position": [
+        207.0,
+        -44.75,
+        173.05
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 6,
+      "component": 0,
+      "position": [
+        253.0,
+        32.7,
+        157.15
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Ancient King",
+      "mapId": 6,
+      "component": 0,
+      "position": [
+        252.4,
+        33.45,
+        200.25
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 108,
+      "component": 0,
+      "position": [
+        259.0,
+        -43.25,
+        256.65
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 111,
+      "component": 0,
+      "position": [
+        238.0,
+        -50.05,
+        61.85
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 115,
+      "component": 0,
+      "position": [
+        357.5,
+        -57.65,
+        199.85
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 13,
+      "component": 0,
+      "position": [
+        214.7,
+        36.25,
+        34.75
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 20,
+      "component": 0,
+      "position": [
+        342.3,
+        -4.0,
+        519.85
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 17,
+      "component": 0,
+      "position": [
+        148.2,
+        -7.0,
+        402.85
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Earth King (Stage 2)",
+      "mapId": 17,
+      "component": 0,
+      "position": [
+        179.0,
+        -9.0,
+        434.35
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Dark Sorcerer",
+      "mapId": 110,
+      "component": 0,
+      "position": [
+        42.0,
+        -49.65,
+        137.85
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 113,
+      "component": 0,
+      "position": [
+        94.5,
+        -84.25,
+        176.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 112,
+      "component": 0,
+      "position": [
+        222.3,
+        -72.75,
+        178.15
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 27,
+      "component": 0,
+      "position": [
+        419.5,
+        -47.75,
+        -152.65
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 32,
+      "component": 0,
+      "position": [
+        37.2,
+        -59.25,
+        -33.15
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Giant Leader",
+      "mapId": 34,
+      "component": 0,
+      "position": [
+        546.5,
+        -50.05,
+        291.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 23,
+      "component": 0,
+      "position": [
+        57.8,
+        -62.25,
+        -51.05
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Widda Queen",
+      "mapId": 23,
+      "component": 0,
+      "position": [
+        63.0,
+        -62.25,
+        -75.15
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Fire Genie",
+      "mapId": 25,
+      "component": 0,
+      "position": [
+        82.2,
+        4.0,
+        543.75
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Fire Lord",
+      "mapId": 25,
+      "component": 0,
+      "position": [
+        49.0,
+        29.0,
+        626.35
+      ]
+    },
+    {
+      "type": "save",
+      "name": "Save Point",
+      "mapId": 37,
+      "component": 0,
+      "position": [
+        246.9,
+        -138.1,
+        160.15
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Dark Knight",
+      "mapId": 36,
+      "component": 0,
+      "position": [
+        333.0,
+        -138.1,
+        264.25
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "Dark Succubus",
+      "mapId": 38,
+      "component": 0,
+      "position": [
+        107.44,
+        -134.9,
+        225.25
+      ]
+    },
+    {
+      "type": "boss",
+      "name": "The Dark One",
+      "mapId": 40,
+      "component": 1,
+      "position": [
+        890.5,
+        9.5,
+        -55.6355
+      ]
+    }
+  ],
   "totals": {
     "maps": 64,
-    "bytes": 55750196,
-    "vertices": 1753750,
-    "triangles": 1386178,
+    "bytes": 45515752,
+    "vertices": 1228915,
+    "archVerts": 797590,
+    "objVerts": 431325,
+    "triangles": 2032774,
+    "objTris": 646596,
+    "objectsUsed": 3166,
+    "savePoints": 20,
+    "bosses": 11,
     "vifErrors": 0
   }
 }

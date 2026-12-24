@@ -59,6 +59,7 @@ class KF4Archive:
     def _load_toc(self) -> None:
         if not self.iso_path.is_file():
             raise FileNotFoundError(f"ISO not found: {self.iso_path}")
+        self.files: dict[str, MapEntry] = {}
         with self.iso_path.open("rb") as f:
             f.seek(16 * SECTOR_SIZE)
             pvd = f.read(SECTOR_SIZE)
@@ -80,9 +81,17 @@ class KF4Archive:
                 entry = toc[base : base + 0x40]
                 name = entry[:0x34].split(b"\0", 1)[0].decode("ascii", "replace")
                 size, rounded_size, offset = struct.unpack_from("<III", entry, 0x34)
-                low = name.lower()
-                if low.endswith(".map") and len(low) == 7 and low[:3].isdigit():
-                    mid = int(low[:3])
+                norm = name.replace("\\", "/").lower()
+                if norm:
+                    self.files[norm] = MapEntry(
+                        map_id=-1,
+                        name=name,
+                        size=size,
+                        offset=offset,
+                        rounded_size=rounded_size,
+                    )
+                if norm.endswith(".map") and len(norm) == 7 and norm[:3].isdigit():
+                    mid = int(norm[:3])
                     self.maps[mid] = MapEntry(
                         map_id=mid,
                         name=name,
@@ -90,6 +99,25 @@ class KF4Archive:
                         offset=offset,
                         rounded_size=rounded_size,
                     )
+
+    def read_archive_file(self, rel_path: str, cache_dir: str | Path | None = None) -> bytes:
+        """Read any KF4.DAT archive member (e.g. 'param/obj.prm'), optionally caching on disk."""
+        norm = rel_path.replace("\\", "/").lstrip("/").lower()
+        if cache_dir is not None:
+            cached = Path(cache_dir) / norm
+            if cached.is_file():
+                return cached.read_bytes()
+        entry = self.files[norm]
+        with self.iso_path.open("rb") as f:
+            f.seek(self.kf4_lba * SECTOR_SIZE + entry.offset)
+            data = f.read(entry.size)
+        if len(data) != entry.size:
+            raise IOError(f"Short read for {entry.name}: got {len(data)} / {entry.size}")
+        if cache_dir is not None:
+            dst = Path(cache_dir) / norm
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(data)
+        return data
 
     def read_map_bytes(self, map_id: int, cache_dir: str | Path | None = None) -> bytes:
         """Read raw NNN.map bytes from cache_dir if present, else from the ISO."""
