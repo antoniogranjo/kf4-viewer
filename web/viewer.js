@@ -43,6 +43,7 @@ const grid = new THREE.GridHelper(1200, 120, 0x3a4457, 0x1e2430);
 helpersGroup.add(grid);
 const axes = new THREE.AxesHelper(24);
 helpersGroup.add(axes);
+helpersGroup.visible = false;
 scene.add(helpersGroup);
 
 // Dual horizontal clipping planes (Y-slice)
