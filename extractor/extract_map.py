@@ -8,11 +8,14 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
+
 from build_world_graph import DATA_DIR, MAPS_CACHE_DIR, WEB_DIR, build_world_graph
 from glb_writer import MeshData, validate_glb, write_glb_meshes
 from iso_reader import DEFAULT_ISO_PATH, KF4Archive
 from kf4_map import (
     COORD_SCALE,
+    extract_map_liquids,
     extract_map_mesh,
     extract_map_objects_mesh,
     extract_map_pois,
@@ -184,6 +187,7 @@ def main() -> int:
         aabb_bad = []
         results = []
         all_pois: list[dict] = []
+        liquid_pos: dict[str, list[np.ndarray]] = {"water": [], "lava": [], "poison": []}
 
         for entry in landmarks["maps"]:
             mid = entry["id"]
@@ -210,6 +214,13 @@ def main() -> int:
             total_vif_errs += res["vifErrors"]
 
             wo = entry["worldOffset"]
+            # Aggregate world-space liquids across canonical maps (skip Forge variants 018/019)
+            if entry["variantOf"] is None:
+                raw_map = archive.read_map_bytes(mid, cache_dir=MAPS_CACHE_DIR)
+                liq = extract_map_liquids(raw_map, scale=COORD_SCALE)
+                wo_arr = np.array(wo, dtype=np.float32)
+                for kind, (lpos, _lidx) in liq.items():
+                    liquid_pos[kind].append(lpos + wo_arr)
             wmin = [round(wo[i] + res["gltfBboxMin"][i], 3) for i in range(3)]
             wmax = [round(wo[i] + res["gltfBboxMax"][i], 3) for i in range(3)]
             center = [round((wmin[i] + wmax[i]) * 0.5, 2) for i in range(3)]
@@ -235,11 +246,11 @@ def main() -> int:
                 "windingFlipped": res["windingFlipped"],
             }
 
-            # World-space POIs (skip duplicate Save Points on Forge story variants 018/019;
+            # World-space POIs (skip duplicate Save Points / Passages on Forge story variants 018/019;
             # keep Earth King boss on Forge Stage 2 visible under map 17 canonical view)
             wkf4 = entry["worldOffsetKF4"]
             for lp in res["localPois"]:
-                if entry["variantOf"] is not None and lp["type"] == "save":
+                if entry["variantOf"] is not None and lp["type"] in ("save", "passage"):
                     continue
                 pos_kf4 = (
                     wkf4[0] + lp["localKF4"][0],
@@ -270,6 +281,28 @@ def main() -> int:
                 f"errs={res['vifErrors']}  {res['name']}"
             )
 
+        # Build combined liquids.glb overlay (water, lava, poison)
+        liquid_meshes: list[MeshData] = []
+        liquid_stats: dict[str, int] = {"waterTris": 0, "lavaTris": 0, "poisonTris": 0, "bytes": 0}
+        for kind, chunks in liquid_pos.items():
+            if not chunks:
+                continue
+            pos = np.concatenate(chunks, axis=0).astype(np.float32)
+            nrm = np.tile(np.array([[0.0, 1.0, 0.0]], dtype=np.float32), (pos.shape[0], 1))
+            col = np.full((pos.shape[0], 3), 255, dtype=np.uint8)
+            idx = np.arange(pos.shape[0], dtype=np.uint32).reshape(-1, 3)
+            liquid_meshes.append(MeshData(name=kind, positions=pos, normals=nrm, colors=col, indices=idx, double_sided=True))
+            liquid_stats[f"{kind}Tris"] = int(idx.shape[0])
+        if liquid_meshes:
+            liq_path = WEB_DIR / "liquids.glb"
+            write_glb_meshes(liq_path, liquid_meshes, scene_name="kf4_liquids")
+            lv = validate_glb(liq_path)
+            liquid_stats["bytes"] = lv["bytes"]
+            print(
+                f"Wrote web/liquids.glb: {lv['bytes']:,} bytes "
+                f"(water={liquid_stats['waterTris']} tris, lava={liquid_stats['lavaTris']} tris, poison={liquid_stats['poisonTris']} tris)"
+            )
+
         c0 = [e for e in landmarks["maps"] if e["component"] == 0 and e["bbox"]]
         world_min = [round(min(e["bbox"]["min"][i] for e in c0), 2) for i in range(3)]
         world_max = [round(max(e["bbox"]["max"][i] for e in c0), 2) for i in range(3)]
@@ -285,7 +318,9 @@ def main() -> int:
             "objTris": total_obj_tris,
             "objectsUsed": total_objs,
             "savePoints": sum(1 for p in all_pois if p["type"] == "save"),
+            "passages": sum(1 for p in all_pois if p["type"] == "passage"),
             "bosses": sum(1 for p in all_pois if p["type"] == "boss"),
+            "liquids": liquid_stats,
             "vifErrors": total_vif_errs,
         }
         landmarks_path.write_text(json.dumps(landmarks, indent=2), encoding="utf-8")
@@ -296,7 +331,7 @@ def main() -> int:
         print(f"  Total bytes:     {total_bytes:,} ({total_bytes/1024/1024:.2f} MB)")
         print(f"  Total vertices:  {total_verts:,} (arch={total_arch_verts:,}, obj={total_obj_verts:,})")
         print(f"  Total triangles: {total_tris:,} (obj={total_obj_tris:,} across {total_objs:,} placed objects)")
-        print(f"  POIs:            {len(all_pois)} ({landmarks['totals']['savePoints']} save points, {landmarks['totals']['bosses']} bosses)")
+        print(f"  POIs:            {len(all_pois)} ({landmarks['totals']['savePoints']} save points, {landmarks['totals']['passages']} passages, {landmarks['totals']['bosses']} bosses)")
         print(f"  Total VIF errs:  {total_vif_errs}")
         print(f"  World bounds C0: min={world_min} max={world_max} (meters)")
         if aabb_bad:

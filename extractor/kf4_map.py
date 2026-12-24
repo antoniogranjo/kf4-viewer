@@ -602,8 +602,122 @@ def extract_map_objects_mesh(
     return all_p, all_n, all_c, all_i, objects_used, vif_errors
 
 
+def extract_map_liquids(
+    data: bytes,
+    scale: float = COORD_SCALE,
+    y_lift: float = 0.06,
+) -> dict[str, tuple[np.ndarray, np.ndarray]]:
+    """Extract water, lava, and poison surfaces from CollisionMesh strips in glTF Y-up meters.
+
+    Returns dict mapping kind ('water'|'lava'|'poison') -> (positions Nx3 float32, indices Mx3 uint32).
+    """
+    header = parse_header(data)
+    records = parse_records(data, header)
+    max_cidx = max((r.collision_mesh_index for r in records if r.collision_mesh_index != 0xFFFF), default=-1)
+    if max_cidx < 0 or header.record_collision_offset <= 0:
+        return {}
+
+    c_offs: list[int] = []
+    cur = header.record_collision_offset
+    for _ in range(max_cidx + 1):
+        if cur + 0x50 > len(data):
+            break
+        msz = struct.unpack_from("<i", data, cur + 0x14)[0]
+        if msz < 0x50:
+            break
+        c_offs.append(cur)
+        cur += msz
+
+    buckets: dict[str, list[tuple[np.ndarray, np.ndarray, np.ndarray]]] = {
+        "water": [],
+        "lava": [],
+        "poison": [],
+    }
+
+    for rec in records:
+        if rec.collision_mesh_index == 0xFFFF or rec.collision_mesh_index >= len(c_offs):
+            continue
+        if rec.flags & RECORD_FLAG_HIDDEN:
+            continue
+
+        at = c_offs[rec.collision_mesh_index]
+        strip_cnt, _s_off, _p_off, pt_cnt = struct.unpack_from("<IIII", data, at)
+        if pt_cnt == 0:
+            continue
+        pcur = at + 0x50
+        valid = True
+        for _ in range(strip_cnt):
+            if pcur + 0x20 > len(data):
+                valid = False
+                break
+            n = struct.unpack_from("<H", data, pcur)[0]
+            pcur += 0x20 + n * 16
+        if not valid or pcur + pt_cnt * 16 > len(data):
+            continue
+        pts_off = pcur
+
+        pts_local = np.frombuffer(data, dtype=np.float32, count=pt_cnt * 4, offset=pts_off).reshape(-1, 4)[:, :3]
+        m_rec = build_record_matrix(rec)
+        r3 = m_rec[:3, :3]
+        t3 = m_rec[:3, 3]
+        pts_kf4 = pts_local.astype(np.float64) @ r3.T + t3
+        pts_gltf = np.empty_like(pts_kf4, dtype=np.float32)
+        pts_gltf[:, 0] = (pts_kf4[:, 0] * scale).astype(np.float32)
+        pts_gltf[:, 1] = (-pts_kf4[:, 1] * scale + y_lift).astype(np.float32)
+        pts_gltf[:, 2] = (-pts_kf4[:, 2] * scale).astype(np.float32)
+
+        haz_off, wat_off = struct.unpack_from("<II", data, at + 0x28)
+        haz_cnt, wat_cnt = struct.unpack_from("<HH", data, at + 0x40)
+
+        for soff, scnt, is_water in ((wat_off, wat_cnt, True), (haz_off, haz_cnt, False)):
+            if scnt == 0 or soff == 0:
+                continue
+            scur = at + soff
+            for _ in range(scnt):
+                if scur + 0x20 > len(data):
+                    break
+                n = struct.unpack_from("<H", data, scur)[0]
+                if scur + 0x20 + n * 16 > len(data):
+                    break
+                for k in range(2, n):
+                    idx0 = struct.unpack_from("<I", data, scur + 0x20 + (k - 2) * 16)[0]
+                    idx1 = struct.unpack_from("<I", data, scur + 0x20 + (k - 1) * 16)[0]
+                    idx2 = struct.unpack_from("<I", data, scur + 0x20 + k * 16)[0]
+                    if idx0 >= pt_cnt or idx1 >= pt_cnt or idx2 >= pt_cnt:
+                        continue
+                    if is_water:
+                        kind = "water"
+                    else:
+                        m0, m1, m2 = struct.unpack_from("<iii", data, scur + 0x20 + (k - 2) * 16 + 4)
+                        eff = m0 if (0 <= m0 < 8 and m1 == 0xFF and m2 == 0xFF) else 6
+                        if eff == 4:
+                            kind = "lava"
+                        elif 1 <= eff <= 3:
+                            kind = "poison"
+                        else:
+                            continue
+                    p0, p1, p2 = pts_gltf[idx0], pts_gltf[idx1], pts_gltf[idx2]
+                    ny = float(np.cross(p1 - p0, p2 - p0)[1])
+                    if abs(ny) < 1e-8 and np.linalg.norm(np.cross(p1 - p0, p2 - p0)) < 1e-6:
+                        continue
+                    if ny < 0.0:
+                        buckets[kind].append((p0, p2, p1))
+                    else:
+                        buckets[kind].append((p0, p1, p2))
+                scur += 0x20 + n * 16
+
+    out: dict[str, tuple[np.ndarray, np.ndarray]] = {}
+    for kind, tris in buckets.items():
+        if not tris:
+            continue
+        arr = np.array(tris, dtype=np.float32).reshape(-1, 3)
+        idx = np.arange(arr.shape[0], dtype=np.uint32).reshape(-1, 3)
+        out[kind] = (arr, idx)
+    return out
+
+
 def extract_map_pois(data: bytes, obj_prm: bytes) -> list[dict]:
-    """Extract high-signal POIs (Save Points & Boss Chambers) in local KF4 coordinates."""
+    """Extract high-signal POIs (Save Points, Symbols of Passage & Boss Chambers) in local KF4 coordinates."""
     header = parse_header(data)
     pois: list[dict] = []
 
@@ -614,11 +728,20 @@ def extract_map_pois(data: bytes, obj_prm: bytes) -> list[dict]:
         def_idx = struct.unpack_from("<H", data, oo + 0x30)[0]
         if def_idx * 0x80 + 0x80 <= len(obj_prm):
             def_word = struct.unpack_from("<I", obj_prm, def_idx * 0x80)[0]
-            if (def_word & 0xFF) == 20:
+            kind = def_word & 0xFF
+            if kind == 20:
                 pois.append(
                     {
                         "type": "save",
                         "name": "Save Point",
+                        "localKF4": [round(px, 2), round(py, 2), round(pz, 2)],
+                    }
+                )
+            elif kind == 12:
+                pois.append(
+                    {
+                        "type": "passage",
+                        "name": "Symbol of Passage",
                         "localKF4": [round(px, 2), round(py, 2), round(pz, 2)],
                     }
                 )

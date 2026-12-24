@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>King's Field IV — World Architecture Viewer</title>
+  <title>King's Field IV — World Architecture Explorer</title>
   <link rel="stylesheet" href="./style.css" />
   <script type="importmap">
     {
@@ -17,26 +17,33 @@
 <body>
   <canvas id="viewport"></canvas>
   <div id="labels-layer"></div>
+  <div id="zen-hint" class="hidden">Press <strong>H</strong> to restore UI</div>
 
   <!-- Top-left title & mode switcher -->
-  <header id="hud-top">
+  <header id="hud-top" class="chrome">
     <div class="brand">
-      <button id="btn-sidebar" class="icon-btn" title="Toggle Map List (Tab)">☰</button>
+      <button id="btn-sidebar" class="icon-btn" title="Toggle Explorer Sidebar (Tab)">☰</button>
       <div>
-        <h1>KF4 World Viewer</h1>
+        <h1>KF4 World Explorer</h1>
         <p id="status-line">Initializing…</p>
       </div>
     </div>
     <div class="mode-switch">
       <button id="btn-mode-world" class="active" title="Stream all interconnected maps in BFS extraction order">Full World</button>
-      <button id="btn-mode-single" title="Load ./test_room.glb (099.map)">Test Room (099)</button>
+      <button id="btn-mode-single" title="Load ./test_room.glb (099.map)">Test Room</button>
     </div>
   </header>
 
+  <!-- Minimal top-center focus/route active banner -->
+  <div id="active-banner" class="chrome hidden">
+    <span id="active-banner-text">Focus active</span>
+    <button id="btn-banner-clear" class="mini-pill">Clear</button>
+  </div>
+
   <!-- Top-right compact controls -->
-  <aside id="hud-controls">
-    <div class="ctrl-row">
-      <label for="sel-viewpoint">Viewpoint</label>
+  <aside id="hud-controls" class="chrome">
+    <div class="ctrl-row" id="viewpoint-row">
+      <label for="sel-viewpoint">View</label>
       <select id="sel-viewpoint">
         <option value="overview">Whole World Overview</option>
         <option value="approach">Palace of Oath (099)</option>
@@ -54,31 +61,25 @@
       <label for="sel-shading">Shading</label>
       <select id="sel-shading">
         <option value="zone">Zone Color</option>
-        <option value="elevation">Elevation</option>
-        <option value="vertex">Vertex Color</option>
+        <option value="elevation">Elevation (Contours)</option>
+        <option value="vertex">PS2 Vertex Color</option>
         <option value="clay">Clay Maquette</option>
         <option value="wire">Wireframe</option>
       </select>
-    </div>
-
-    <div class="ctrl-row toggle-group">
-      <button id="btn-side" class="chip active" title="Toggle DoubleSide vs FrontSide cutaway">Double-Sided</button>
-      <button id="btn-objects" class="chip active" title="Toggle static architectural MapObjects (doors, bridges, altars)">Objects</button>
-      <button id="btn-grid" class="chip active" title="Toggle 10m grid &amp; axes">Grid</button>
-      <button id="btn-labels" class="chip active" title="Toggle floating area labels">Labels</button>
-      <button id="btn-pois" class="chip active" title="Toggle Save Point &amp; Boss markers">POIs</button>
-      <button id="btn-links" class="chip" title="Toggle map connection graph (amber = seam, pink = warp)">Links</button>
-    </div>
-
-    <div id="world-extras" class="ctrl-row toggle-group">
-      <button id="btn-dark" class="chip" title="Toggle Dark Reality finale (039, 040)">Dark Reality</button>
-      <button id="btn-variants" class="chip" title="Toggle Forge story variants (018, 019)">Forge Variants</button>
     </div>
 
     <div id="elev-legend" class="hidden">
       <span class="leg-val">-190m</span>
       <span class="leg-bar"></span>
       <span class="leg-val">+210m</span>
+    </div>
+
+    <div class="ctrl-row toggle-group">
+      <button id="btn-side" class="chip" title="Toggle FrontSide Cutaway vs Double-Sided">Cutaway</button>
+      <button id="btn-objects" class="chip active" title="Toggle static MapObjects (doors, bridges, shrines)">Objects</button>
+      <button id="btn-liquids" class="chip active" title="Toggle water, lava &amp; poison surfaces">Liquids</button>
+      <button id="btn-labels" class="chip active" title="Toggle floating area labels">Labels</button>
+      <button id="btn-pois" class="chip active" title="Toggle Save Points, Passages &amp; Bosses">POIs</button>
     </div>
 
     <div class="ctrl-block">
@@ -90,34 +91,122 @@
         <input id="slice-min" type="range" min="-210" max="230" step="1" value="-210" />
         <input id="slice-max" type="range" min="-210" max="230" step="1" value="230" />
       </div>
+      <div class="strata-row">
+        <button class="strata-chip active" data-lo="-210" data-hi="230">All</button>
+        <button class="strata-chip" data-lo="10" data-hi="230">Peaks</button>
+        <button class="strata-chip" data-lo="-45" data-hi="50">Surface</button>
+        <button class="strata-chip" data-lo="-105" data-hi="10">L2</button>
+        <button class="strata-chip" data-lo="-140" data-hi="-20">L1/Sea</button>
+        <button class="strata-chip" data-lo="-210" data-hi="-85">Abyss</button>
+      </div>
     </div>
 
-    <div class="ctrl-row">
-      <button id="btn-reset" class="chip wide" title="Reset Camera (R)">Reset View (R)</button>
-    </div>
+    <details id="more-options">
+      <summary>More Layers &amp; Actions</summary>
+      <div class="more-body">
+        <div class="ctrl-row toggle-group">
+          <button id="btn-links" class="chip" title="Toggle map connection graph (amber = seam, pink = warp)">Links</button>
+          <button id="btn-fog" class="chip active" title="Toggle atmospheric depth fog">Fog</button>
+          <button id="btn-grid" class="chip active" title="Toggle 10m grid &amp; axes">Grid</button>
+          <button id="btn-dark" class="chip" title="Toggle Dark Reality finale (039, 040)">Dark Reality</button>
+          <button id="btn-variants" class="chip" title="Toggle Forge story variants (018, 019)">Forge Variants</button>
+        </div>
+        <div class="action-pair">
+          <button id="btn-reset" class="chip" title="Reset Camera (R)">Reset (R)</button>
+          <button id="btn-copy-link" class="chip" title="Copy shareable camera URL">Copy Link</button>
+          <button id="btn-zen" class="chip" title="Clean screenshot mode (H)">Zen (H)</button>
+        </div>
+      </div>
+    </details>
 
     <div id="progress-wrap" class="hidden">
       <div id="progress-bar"></div>
     </div>
   </aside>
 
-  <!-- Collapsible left sidebar -->
-  <nav id="sidebar">
-    <div class="sidebar-head">
-      <input id="search-maps" type="search" placeholder="Filter maps, zones, POIs…" />
-      <div class="sidebar-actions">
-        <button id="btn-show-all" class="mini-btn">All</button>
-        <button id="btn-hide-all" class="mini-btn">None</button>
-        <button id="btn-clear-solo" class="mini-btn hidden">Exit Solo</button>
-      </div>
+  <!-- Left Sidebar: Maps & Route Finder -->
+  <nav id="sidebar" class="chrome">
+    <div class="sidebar-tabs">
+      <button id="tab-maps" class="active">Maps</button>
+      <button id="tab-route">Route Finder</button>
     </div>
-    <div id="map-list"></div>
+
+    <div id="panel-maps" class="tab-panel">
+      <div class="sidebar-head">
+        <input id="search-maps" type="search" placeholder="Filter maps, zones, IDs…" />
+        <div class="sidebar-actions">
+          <button id="btn-show-all" class="mini-btn">All</button>
+          <button id="btn-hide-all" class="mini-btn">None</button>
+          <button id="btn-clear-solo" class="mini-btn hidden">Exit Solo</button>
+        </div>
+      </div>
+      <div id="map-list"></div>
+    </div>
+
+    <div id="panel-route" class="tab-panel hidden">
+      <div class="route-form">
+        <label class="route-label">From</label>
+        <select id="route-from"></select>
+        <label class="route-label">To</label>
+        <select id="route-to"></select>
+        <div class="route-btns">
+          <button id="btn-route-find" class="chip active">Find Path</button>
+          <button id="btn-route-swap" class="chip" title="Swap start &amp; destination">⇅</button>
+          <button id="btn-route-clear" class="chip">Clear</button>
+        </div>
+        <p id="route-summary" class="route-summary">Pick two areas to illuminate the shortest interconnected path in X-Ray ghost mode.</p>
+      </div>
+      <div id="route-steps"></div>
+    </div>
   </nav>
 
-  <!-- Bottom readout -->
-  <footer id="hud-bottom">
-    <span id="stats-readout">Verts: — · Tris: —</span>
-    <span class="hint">LMB orbit · RMB pan · Scroll zoom · WASD/QE fly · Shift fast · R reset · Tab list</span>
+  <!-- Floating 3D Click-to-Inspect Card -->
+  <section id="inspector" class="chrome hidden">
+    <div class="insp-head">
+      <div>
+        <div class="insp-kicker">
+          <span id="insp-dot" class="dot"></span>
+          <span id="insp-id">099</span>
+          <span id="insp-zone">Approach &amp; Village</span>
+        </div>
+        <h2 id="insp-name">Palace of Oath Exterior</h2>
+      </div>
+      <button id="btn-insp-close" class="icon-btn small" title="Close Inspector">×</button>
+    </div>
+    <div id="insp-meta" class="insp-meta"></div>
+    <div class="insp-actions">
+      <button id="btn-insp-ghost" class="chip" title="Dim all other maps to translucent X-Ray ghost context">Ghost Focus</button>
+      <button id="btn-insp-solo" class="chip">Solo</button>
+      <button id="btn-insp-from" class="chip">From</button>
+      <button id="btn-insp-to" class="chip">To</button>
+      <button id="btn-insp-hide" class="chip">Hide</button>
+    </div>
+    <div class="insp-section">
+      <div class="insp-sec-title">Connected Neighbors</div>
+      <div id="insp-neighbors" class="chip-wrap"></div>
+    </div>
+    <div id="insp-pois-wrap" class="insp-section hidden">
+      <div class="insp-sec-title">Landmarks Here</div>
+      <div id="insp-pois" class="chip-wrap"></div>
+    </div>
+  </section>
+
+  <!-- Bottom status bar + Compass -->
+  <footer id="hud-bottom" class="chrome">
+    <div class="bottom-left">
+      <div id="compass" title="Camera Heading">
+        <div id="compass-ring">
+          <span class="c-n">N</span>
+          <span class="c-e">E</span>
+          <span class="c-s">S</span>
+          <span class="c-w">W</span>
+        </div>
+      </div>
+      <span id="cam-elev">Y: +0.0m</span>
+      <span class="sep">·</span>
+      <span id="stats-readout">Verts: — · Tris: —</span>
+    </div>
+    <span class="hint">Click room to inspect · LMB orbit · RMB pan · WASD/QE fly · Shift fast · R reset · H zen</span>
   </footer>
 
   <script type="module" src="./viewer.js"></script>
