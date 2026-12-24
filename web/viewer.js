@@ -745,9 +745,9 @@ async function ensureLandmarks() {
 function populateRouteSelects() {
   const sorted = [...landmarks.maps]
     .filter((m) => m.variantOf === null)
-    .sort((a, b) => a.order - b.order);
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base', numeric: true }));
   const html = sorted
-    .map((m) => `<option value="${m.id}">${String(m.id).padStart(3, '0')} — ${m.name}</option>`)
+    .map((m) => `<option value="${m.id}">${m.name} (${String(m.id).padStart(3, '0')})</option>`)
     .join('');
   routeFromSel.innerHTML = html;
   routeToSel.innerHTML = html;
@@ -1057,7 +1057,11 @@ function renderSidebar() {
   }
 
   mapList.innerHTML = '';
-  for (const [zone, entries] of byZone.entries()) {
+  const sortedZones = [...byZone.entries()].sort((a, b) =>
+    a[0].localeCompare(b[0], undefined, { sensitivity: 'base', numeric: true })
+  );
+  for (const [zone, entries] of sortedZones) {
+    entries.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base', numeric: true }));
     const zh = document.createElement('div');
     zh.className = 'zone-header';
 
