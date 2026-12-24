@@ -15,6 +15,9 @@
 *.map
 *.MAP
 
+# Netlify local link state
+.netlify/
+
 # Python / OS / IDE noise
 __pycache__/
 *.pyc
